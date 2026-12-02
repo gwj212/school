@@ -1,0 +1,412 @@
+{
+  "scene_id": "chair_504_72568_140841",
+  "category": "chair",
+  "mode": "geodiff_vggt_1real7target",
+  "dataset_source": "/root/datasets/co3d_legacy/co3d_completion_train/chair_504_72568_140841",
+  "input_indices": [
+    0
+  ],
+  "target_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "views": [
+    {
+      "index": 0,
+      "original_index": 0,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/chair_504_72568_140841/images/00.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/chair_504_72568_140841/images/00.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/chair_504_72568_140841/masks/00.png",
+      "extrinsic": [
+        [
+          0.9694874286651611,
+          0.09712245315313339,
+          0.22508089244365692,
+          0.12038606405258179
+        ],
+        [
+          -0.11207955330610275,
+          0.9921966791152954,
+          0.05462544038891792,
+          -0.5509400367736816
+        ],
+        [
+          -0.21801914274692535,
+          -0.07818564027547836,
+          0.9728075861930847,
+          6.718580722808838
+        ]
+      ],
+      "intrinsic": [
+        [
+          471.2609510421753,
+          0.0,
+          139.5000000114087
+        ],
+        [
+          0.0,
+          471.2609510421753,
+          309.4999999885913
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 620,
+      "width": 278,
+      "frame_number": 1,
+      "co3d_path": "chair/504_72568_140841/images/frame000001.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 1,
+      "original_index": 4,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/chair_504_72568_140841/images/04.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/chair_504_72568_140841/images/04.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/chair_504_72568_140841/masks/04.png",
+      "extrinsic": [
+        [
+          0.8988864421844482,
+          0.31900304555892944,
+          0.30040016770362854,
+          -1.0041704177856445
+        ],
+        [
+          -0.29442110657691956,
+          0.9474489688873291,
+          -0.1251264065504074,
+          0.5321848392486572
+        ],
+        [
+          -0.3245295584201813,
+          0.024030279368162155,
+          0.9455702900886536,
+          4.900693893432617
+        ]
+      ],
+      "intrinsic": [
+        [
+          476.24288153648376,
+          0.0,
+          139.0
+        ],
+        [
+          0.0,
+          476.24288153648376,
+          310.5000000114087
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 620,
+      "width": 278,
+      "frame_number": 26,
+      "co3d_path": "chair/504_72568_140841/images/frame000026.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 2,
+      "original_index": 9,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/chair_504_72568_140841/images/09.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/chair_504_72568_140841/images/09.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/chair_504_72568_140841/masks/09.png",
+      "extrinsic": [
+        [
+          -0.032161302864551544,
+          0.004849954508244991,
+          0.9994709491729736,
+          0.6591498255729675
+        ],
+        [
+          0.806451141834259,
+          0.5908499956130981,
+          0.02308313548564911,
+          1.258962631225586
+        ],
+        [
+          -0.590425431728363,
+          0.8067668676376343,
+          -0.02291375771164894,
+          3.548707962036133
+        ]
+      ],
+      "intrinsic": [
+        [
+          473.86540484428406,
+          0.0,
+          139.0
+        ],
+        [
+          0.0,
+          473.86540484428406,
+          310.5000000114087
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 620,
+      "width": 278,
+      "frame_number": 59,
+      "co3d_path": "chair/504_72568_140841/images/frame000059.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 3,
+      "original_index": 13,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/chair_504_72568_140841/images/13.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/chair_504_72568_140841/images/13.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/chair_504_72568_140841/masks/13.png",
+      "extrinsic": [
+        [
+          -0.9543227553367615,
+          0.015188920311629772,
+          0.29839134216308594,
+          -1.3143742084503174
+        ],
+        [
+          0.2952626943588257,
+          -0.1047983467578888,
+          0.9496511220932007,
+          1.3535760641098022
+        ],
+        [
+          0.045695096254348755,
+          0.9943774938583374,
+          0.09552672505378723,
+          3.939215898513794
+        ]
+      ],
+      "intrinsic": [
+        [
+          472.6120762825012,
+          0.0,
+          138.4999999885913
+        ],
+        [
+          0.0,
+          472.6120762825012,
+          309.4999999885913
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 620,
+      "width": 278,
+      "frame_number": 85,
+      "co3d_path": "chair/504_72568_140841/images/frame000085.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 4,
+      "original_index": 18,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/chair_504_72568_140841/images/18.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/chair_504_72568_140841/images/18.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/chair_504_72568_140841/masks/18.png",
+      "extrinsic": [
+        [
+          0.13686469197273254,
+          0.36239543557167053,
+          -0.9219205975532532,
+          0.4255947172641754
+        ],
+        [
+          -0.8369987607002258,
+          0.5400760173797607,
+          0.0880395844578743,
+          0.8903353214263916
+        ],
+        [
+          0.5298123955726624,
+          0.7595968842506409,
+          0.377241849899292,
+          3.7400739192962646
+        ]
+      ],
+      "intrinsic": [
+        [
+          472.2306659221649,
+          0.0,
+          139.0
+        ],
+        [
+          0.0,
+          472.2306659221649,
+          310.5000000114087
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 620,
+      "width": 278,
+      "frame_number": 117,
+      "co3d_path": "chair/504_72568_140841/images/frame000117.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 5,
+      "original_index": 22,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/chair_504_72568_140841/images/22.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/chair_504_72568_140841/images/22.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/chair_504_72568_140841/masks/22.png",
+      "extrinsic": [
+        [
+          0.9396392703056335,
+          0.011397512629628181,
+          -0.34197676181793213,
+          0.5894205570220947
+        ],
+        [
+          -0.15282584726810455,
+          0.908195972442627,
+          -0.38964635133743286,
+          -0.04001518711447716
+        ],
+        [
+          0.3061409294605255,
+          0.4183899164199829,
+          0.855118453502655,
+          4.556057453155518
+        ]
+      ],
+      "intrinsic": [
+        [
+          478.73316740989685,
+          0.0,
+          138.4999999885913
+        ],
+        [
+          0.0,
+          478.73316740989685,
+          309.4999999885913
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 620,
+      "width": 278,
+      "frame_number": 143,
+      "co3d_path": "chair/504_72568_140841/images/frame000143.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 6,
+      "original_index": 27,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/chair_504_72568_140841/images/27.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/chair_504_72568_140841/images/27.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/chair_504_72568_140841/masks/27.png",
+      "extrinsic": [
+        [
+          0.9891674518585205,
+          -0.016572436317801476,
+          -0.14585287868976593,
+          -0.11652984470129013
+        ],
+        [
+          -0.022753173485398293,
+          0.9642878174781799,
+          -0.2638775110244751,
+          0.25454723834991455
+        ],
+        [
+          0.14501723647117615,
+          0.2643376886844635,
+          0.9534650444984436,
+          4.319291114807129
+        ]
+      ],
+      "intrinsic": [
+        [
+          478.24232816696167,
+          0.0,
+          138.4999999885913
+        ],
+        [
+          0.0,
+          478.24232816696167,
+          310.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 620,
+      "width": 278,
+      "frame_number": 176,
+      "co3d_path": "chair/504_72568_140841/images/frame000176.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 7,
+      "original_index": 31,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/chair_504_72568_140841/images/31.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/chair_504_72568_140841/images/31.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/chair_504_72568_140841/masks/31.png",
+      "extrinsic": [
+        [
+          0.997918426990509,
+          0.006676703225821257,
+          0.0641421377658844,
+          0.061656653881073
+        ],
+        [
+          -0.008506039157509804,
+          0.9995635747909546,
+          0.028289413079619408,
+          -0.509133517742157
+        ],
+        [
+          -0.06392526626586914,
+          -0.028776122257113457,
+          0.9975396990776062,
+          6.839480876922607
+        ]
+      ],
+      "intrinsic": [
+        [
+          474.8417146205902,
+          0.0,
+          139.0
+        ],
+        [
+          0.0,
+          474.8417146205902,
+          310.5000000114087
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 620,
+      "width": 278,
+      "frame_number": 202,
+      "co3d_path": "chair/504_72568_140841/images/frame000202.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    }
+  ]
+}

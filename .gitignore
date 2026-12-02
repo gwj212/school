@@ -1,59 +1,19 @@
-# Python caches and virtual environments
 __pycache__/
 *.py[cod]
 .pytest_cache/
-.mypy_cache/
 .ruff_cache/
-.venv/
-venv/
-
-# Datasets and generated artifacts
-data/
-datasets/
+.repro_paths
+.env
+.env.*
+env/
 outputs/
-output/
-results/
-logs/
-cache/
-tmp/
-wandb/
-runs/
-
-# Model weights and checkpoints
-weights/
+data/
+check_points/
 checkpoints/
-models/
+ckpts/
 *.pt
 *.pth
 *.ckpt
 *.safetensors
-*.bin
-
-# Rendered media, archives, and numerical dumps
-*.png
-*.jpg
-*.jpeg
-*.webp
-*.gif
-*.mp4
-*.ply
-*.npy
-*.npz
-*.csv
-*.tsv
-*.tar
-*.tar.gz
-*.zip
-
-# Documents and local tooling artifacts
-*.docx
-*.pdf
-.codex_work/
-.docx_work/
-.spreadsheet_work/
-
-# Editor and OS files
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
+*.log
+candidates/MVGenMaster/

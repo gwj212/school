@@ -1,0 +1,438 @@
+{
+  "scene_id": "couch_602_93414_185617",
+  "category": "couch",
+  "mode": "my_test_multiview_8_mvgen_1real7gen",
+  "dataset_source": "/root/vggt/my_test_multiview/couch_602_93414_185617",
+  "camera_source": "/root/datasets/co3d_legacy/co3d_completion_test/couch_602_93414_185617",
+  "camera_mapping_note": "my_test_multiview stores RGB only; cameras are recovered by minimum-MSE monotonic matching to the 24-frame completion-test copy of the same CO3D sequence.",
+  "input_indices": [
+    0
+  ],
+  "target_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "views": [
+    {
+      "index": 0,
+      "original_index": 0,
+      "image": "/root/vggt/my_test_multiview/couch_602_93414_185617/00.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/couch_602_93414_185617/00.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/couch_602_93414_185617/masks/00.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/couch_602_93414_185617/images/00.jpg",
+      "camera_match_mse_96": 0.0,
+      "extrinsic": [
+        [
+          0.890809953212738,
+          0.275433212518692,
+          -0.36137819290161133,
+          0.1089850440621376
+        ],
+        [
+          -0.253773957490921,
+          0.961313009262085,
+          0.10712645202875137,
+          -0.28745728731155396
+        ],
+        [
+          0.3769037425518036,
+          -0.003720932872965932,
+          0.9262449741363525,
+          5.145135879516602
+        ]
+      ],
+      "intrinsic": [
+        [
+          489.457200050354,
+          0.0,
+          165.50000001862645
+        ],
+        [
+          0.0,
+          489.457200050354,
+          302.00000001862645
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 605,
+      "width": 332,
+      "test_image_height": 605,
+      "test_image_width": 332,
+      "frame_number": 1,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 1,
+      "original_index": 3,
+      "image": "/root/vggt/my_test_multiview/couch_602_93414_185617/01.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/couch_602_93414_185617/01.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/couch_602_93414_185617/masks/03.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/couch_602_93414_185617/images/03.jpg",
+      "camera_match_mse_96": 0.0015885784523561597,
+      "extrinsic": [
+        [
+          0.9169317483901978,
+          0.19748854637145996,
+          -0.34674835205078125,
+          -0.00427854061126709
+        ],
+        [
+          -0.20506127178668976,
+          0.978632390499115,
+          0.015116149559617043,
+          -0.8252936601638794
+        ],
+        [
+          0.342324435710907,
+          0.05724417790770531,
+          0.9378364086151123,
+          5.244176387786865
+        ]
+      ],
+      "intrinsic": [
+        [
+          488.11714601516724,
+          0.0,
+          166.49999998137355
+        ],
+        [
+          0.0,
+          488.11714601516724,
+          302.00000001862645
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 605,
+      "width": 332,
+      "test_image_height": 605,
+      "test_image_width": 332,
+      "frame_number": 27,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 2,
+      "original_index": 7,
+      "image": "/root/vggt/my_test_multiview/couch_602_93414_185617/02.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/couch_602_93414_185617/02.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/couch_602_93414_185617/masks/07.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/couch_602_93414_185617/images/07.jpg",
+      "camera_match_mse_96": 0.019593356177210808,
+      "extrinsic": [
+        [
+          0.9965152740478516,
+          0.031211448833346367,
+          -0.07735048234462738,
+          -0.32750681042671204
+        ],
+        [
+          -0.030054911971092224,
+          0.9994190335273743,
+          0.016071483492851257,
+          0.1521056741476059
+        ],
+        [
+          0.07780715823173523,
+          -0.013690716587007046,
+          0.9968743920326233,
+          4.4584527015686035
+        ]
+      ],
+      "intrinsic": [
+        [
+          489.12431383132935,
+          0.0,
+          166.0
+        ],
+        [
+          0.0,
+          489.12431383132935,
+          302.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 605,
+      "width": 332,
+      "test_image_height": 605,
+      "test_image_width": 332,
+      "frame_number": 62,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 3,
+      "original_index": 10,
+      "image": "/root/vggt/my_test_multiview/couch_602_93414_185617/03.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/couch_602_93414_185617/03.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/couch_602_93414_185617/masks/10.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/couch_602_93414_185617/images/10.jpg",
+      "camera_match_mse_96": 0.01566995494067669,
+      "extrinsic": [
+        [
+          0.9957296848297119,
+          -0.08368775993585587,
+          0.03897153213620186,
+          -0.3817863464355469
+        ],
+        [
+          0.08195038139820099,
+          0.9956545233726501,
+          0.04422897845506668,
+          0.4269910156726837
+        ],
+        [
+          -0.04250360652804375,
+          -0.04084637388586998,
+          0.9982609748840332,
+          4.1780476570129395
+        ]
+      ],
+      "intrinsic": [
+        [
+          492.2372016906738,
+          0.0,
+          166.0
+        ],
+        [
+          0.0,
+          492.2372016906738,
+          302.00000001862645
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 605,
+      "width": 332,
+      "test_image_height": 605,
+      "test_image_width": 332,
+      "frame_number": 88,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 4,
+      "original_index": 13,
+      "image": "/root/vggt/my_test_multiview/couch_602_93414_185617/04.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/couch_602_93414_185617/04.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/couch_602_93414_185617/masks/13.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/couch_602_93414_185617/images/13.jpg",
+      "camera_match_mse_96": 0.037466879934072495,
+      "extrinsic": [
+        [
+          0.8942280411720276,
+          -0.33779650926589966,
+          0.2936830222606659,
+          -0.5514132976531982
+        ],
+        [
+          0.3192163109779358,
+          0.9412050247192383,
+          0.11060763150453568,
+          0.5109102129936218
+        ],
+        [
+          -0.313778817653656,
+          -0.005160036496818066,
+          0.9494820833206177,
+          3.9459314346313477
+        ]
+      ],
+      "intrinsic": [
+        [
+          483.08126735687256,
+          0.0,
+          166.49999998137355
+        ],
+        [
+          0.0,
+          483.08126735687256,
+          302.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 605,
+      "width": 332,
+      "test_image_height": 605,
+      "test_image_width": 332,
+      "frame_number": 114,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 5,
+      "original_index": 17,
+      "image": "/root/vggt/my_test_multiview/couch_602_93414_185617/05.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/couch_602_93414_185617/05.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/couch_602_93414_185617/masks/17.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/couch_602_93414_185617/images/17.jpg",
+      "camera_match_mse_96": 0.030942022800445557,
+      "extrinsic": [
+        [
+          0.6521797776222229,
+          -0.4795181155204773,
+          0.587131917476654,
+          -0.5016487240791321
+        ],
+        [
+          0.46464502811431885,
+          0.864829957485199,
+          0.1901949793100357,
+          0.4896799921989441
+        ],
+        [
+          -0.5989712476730347,
+          0.14876659214496613,
+          0.7868303656578064,
+          4.038153648376465
+        ]
+      ],
+      "intrinsic": [
+        [
+          490.2932744026184,
+          0.0,
+          166.49999998137355
+        ],
+        [
+          0.0,
+          490.2932744026184,
+          302.00000001862645
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 605,
+      "width": 332,
+      "test_image_height": 605,
+      "test_image_width": 332,
+      "frame_number": 149,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 6,
+      "original_index": 20,
+      "image": "/root/vggt/my_test_multiview/couch_602_93414_185617/06.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/couch_602_93414_185617/06.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/couch_602_93414_185617/masks/20.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/couch_602_93414_185617/images/20.jpg",
+      "camera_match_mse_96": 0.010060293599963188,
+      "extrinsic": [
+        [
+          0.43360182642936707,
+          -0.5507049560546875,
+          0.7132415175437927,
+          -0.569450855255127
+        ],
+        [
+          0.5344899296760559,
+          0.7944266200065613,
+          0.2884560525417328,
+          0.43317824602127075
+        ],
+        [
+          -0.7254722118377686,
+          0.2561453580856323,
+          0.6388111114501953,
+          4.2465643882751465
+        ]
+      ],
+      "intrinsic": [
+        [
+          495.16637086868286,
+          0.0,
+          166.0
+        ],
+        [
+          0.0,
+          495.16637086868286,
+          302.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 605,
+      "width": 332,
+      "test_image_height": 605,
+      "test_image_width": 332,
+      "frame_number": 175,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 7,
+      "original_index": 23,
+      "image": "/root/vggt/my_test_multiview/couch_602_93414_185617/07.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/couch_602_93414_185617/07.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/couch_602_93414_185617/masks/23.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/couch_602_93414_185617/images/23.jpg",
+      "camera_match_mse_96": 0.0,
+      "extrinsic": [
+        [
+          0.3207140266895294,
+          -0.5757717490196228,
+          0.752083420753479,
+          -1.8816968202590942
+        ],
+        [
+          0.6084200739860535,
+          0.7337809205055237,
+          0.3023088276386261,
+          -0.16482548415660858
+        ],
+        [
+          -0.7259253263473511,
+          0.3606279492378235,
+          0.5856449007987976,
+          4.271551132202148
+        ]
+      ],
+      "intrinsic": [
+        [
+          496.07285356521606,
+          0.0,
+          166.0
+        ],
+        [
+          0.0,
+          496.07285356521606,
+          302.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 605,
+      "width": 332,
+      "test_image_height": 605,
+      "test_image_width": 332,
+      "frame_number": 202,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    }
+  ]
+}

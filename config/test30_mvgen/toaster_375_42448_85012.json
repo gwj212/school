@@ -1,0 +1,438 @@
+{
+  "scene_id": "toaster_375_42448_85012",
+  "category": "toaster",
+  "mode": "my_test_multiview_8_mvgen_1real7gen",
+  "dataset_source": "/root/vggt/my_test_multiview/toaster_375_42448_85012",
+  "camera_source": "/root/datasets/co3d_legacy/co3d_completion_test/toaster_375_42448_85012",
+  "camera_mapping_note": "my_test_multiview stores RGB only; cameras are recovered by minimum-MSE monotonic matching to the 24-frame completion-test copy of the same CO3D sequence.",
+  "input_indices": [
+    0
+  ],
+  "target_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "views": [
+    {
+      "index": 0,
+      "original_index": 0,
+      "image": "/root/vggt/my_test_multiview/toaster_375_42448_85012/00.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/toaster_375_42448_85012/00.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/toaster_375_42448_85012/masks/00.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/toaster_375_42448_85012/images/00.jpg",
+      "camera_match_mse_96": 1.7810547205954208e-06,
+      "extrinsic": [
+        [
+          0.9996733069419861,
+          0.008978360332548618,
+          -0.023931195959448814,
+          0.41085031628608704
+        ],
+        [
+          -0.008011283352971077,
+          0.9991593360900879,
+          0.0402047298848629,
+          -2.554833173751831
+        ],
+        [
+          0.024272050708532333,
+          -0.03999987617135048,
+          0.998904824256897,
+          10.361530303955078
+        ]
+      ],
+      "intrinsic": [
+        [
+          804.1062469482422,
+          0.0,
+          288.40793200582266
+        ],
+        [
+          0.0,
+          803.5371696326383,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1256,
+      "test_image_width": 706,
+      "frame_number": 1,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 1,
+      "original_index": 3,
+      "image": "/root/vggt/my_test_multiview/toaster_375_42448_85012/01.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/toaster_375_42448_85012/01.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/toaster_375_42448_85012/masks/03.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/toaster_375_42448_85012/images/03.jpg",
+      "camera_match_mse_96": 0.006952669937163591,
+      "extrinsic": [
+        [
+          0.8678275346755981,
+          -0.3322802782058716,
+          0.3694119453430176,
+          0.08659369498491287
+        ],
+        [
+          0.306162565946579,
+          0.9431801438331604,
+          0.12913458049297333,
+          -0.7917170524597168
+        ],
+        [
+          -0.39133086800575256,
+          0.0010335547849535942,
+          0.9202494621276855,
+          9.316367149353027
+        ]
+      ],
+      "intrinsic": [
+        [
+          815.3361968994141,
+          0.0,
+          288.40793200582266
+        ],
+        [
+          0.0,
+          814.7591719900727,
+          511.592356693403
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1256,
+      "test_image_width": 706,
+      "frame_number": 27,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 2,
+      "original_index": 7,
+      "image": "/root/vggt/my_test_multiview/toaster_375_42448_85012/02.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/toaster_375_42448_85012/02.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/toaster_375_42448_85012/masks/07.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/toaster_375_42448_85012/images/07.jpg",
+      "camera_match_mse_96": 0.021446775645017624,
+      "extrinsic": [
+        [
+          -0.43607714772224426,
+          -0.6070747375488281,
+          0.664301872253418,
+          -0.4161524772644043
+        ],
+        [
+          0.5312076210975647,
+          0.4222094714641571,
+          0.7345458269119263,
+          -0.8702724575996399
+        ],
+        [
+          -0.726398766040802,
+          0.6732009053230286,
+          0.13836683332920074,
+          9.244991302490234
+        ]
+      ],
+      "intrinsic": [
+        [
+          808.4216766357422,
+          0.0,
+          287.59206799417734
+        ],
+        [
+          0.0,
+          807.8495452297722,
+          512.407643306597
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1256,
+      "test_image_width": 706,
+      "frame_number": 62,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 3,
+      "original_index": 10,
+      "image": "/root/vggt/my_test_multiview/toaster_375_42448_85012/03.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/toaster_375_42448_85012/03.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/toaster_375_42448_85012/masks/10.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/toaster_375_42448_85012/images/10.jpg",
+      "camera_match_mse_96": 0.008904467336833477,
+      "extrinsic": [
+        [
+          -0.9917702674865723,
+          -0.08592420816421509,
+          0.09491423517465591,
+          0.013332968577742577
+        ],
+        [
+          0.07732091844081879,
+          0.18890368938446045,
+          0.9789468050003052,
+          -0.2427491843700409
+        ],
+        [
+          -0.10204488039016724,
+          0.9782292246818542,
+          -0.18070532381534576,
+          9.472593307495117
+        ]
+      ],
+      "intrinsic": [
+        [
+          812.5532913208008,
+          0.0,
+          288.40793200582266
+        ],
+        [
+          0.0,
+          811.9782359129305,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1256,
+      "test_image_width": 706,
+      "frame_number": 88,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 4,
+      "original_index": 13,
+      "image": "/root/vggt/my_test_multiview/toaster_375_42448_85012/04.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/toaster_375_42448_85012/04.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/toaster_375_42448_85012/masks/13.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/toaster_375_42448_85012/images/13.jpg",
+      "camera_match_mse_96": 0.011311310343444347,
+      "extrinsic": [
+        [
+          -0.7262951731681824,
+          0.4828043580055237,
+          -0.4892803728580475,
+          -0.03198973461985588
+        ],
+        [
+          -0.38187602162361145,
+          0.30844470858573914,
+          0.8712247610092163,
+          -0.03054693154990673
+        ],
+        [
+          0.5715470314025879,
+          0.8196107745170593,
+          -0.03965050354599953,
+          9.486533164978027
+        ]
+      ],
+      "intrinsic": [
+        [
+          800.545166015625,
+          0.0,
+          288.40793200582266
+        ],
+        [
+          0.0,
+          799.9786089271497,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1256,
+      "test_image_width": 706,
+      "frame_number": 114,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 5,
+      "original_index": 16,
+      "image": "/root/vggt/my_test_multiview/toaster_375_42448_85012/05.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/toaster_375_42448_85012/05.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/toaster_375_42448_85012/masks/16.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/toaster_375_42448_85012/images/16.jpg",
+      "camera_match_mse_96": 0.02477680705487728,
+      "extrinsic": [
+        [
+          0.06309710443019867,
+          0.729550838470459,
+          -0.681009829044342,
+          0.41021978855133057
+        ],
+        [
+          -0.6016057133674622,
+          0.5722579956054688,
+          0.557307243347168,
+          -0.7224546074867249
+        ],
+        [
+          0.7962972521781921,
+          0.3745349049568176,
+          0.4750097393989563,
+          9.544621467590332
+        ]
+      ],
+      "intrinsic": [
+        [
+          803.943717956543,
+          0.0,
+          288.0
+        ],
+        [
+          0.0,
+          803.3747556649955,
+          511.592356693403
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1256,
+      "test_image_width": 706,
+      "frame_number": 140,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 6,
+      "original_index": 20,
+      "image": "/root/vggt/my_test_multiview/toaster_375_42448_85012/06.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/toaster_375_42448_85012/06.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/toaster_375_42448_85012/masks/20.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/toaster_375_42448_85012/images/20.jpg",
+      "camera_match_mse_96": 0.014509258791804314,
+      "extrinsic": [
+        [
+          0.9491491913795471,
+          0.2000010758638382,
+          -0.2431364357471466,
+          1.5384637117385864
+        ],
+        [
+          -0.19324995577335358,
+          0.9797937273979187,
+          0.05156264826655388,
+          -2.7344138622283936
+        ],
+        [
+          0.2485361397266388,
+          -0.0019545441027730703,
+          0.9686206579208374,
+          11.334766387939453
+        ]
+      ],
+      "intrinsic": [
+        [
+          800.9481582641602,
+          0.0,
+          287.59206799417734
+        ],
+        [
+          0.0,
+          800.3813159723951,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1256,
+      "test_image_width": 706,
+      "frame_number": 175,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 7,
+      "original_index": 23,
+      "image": "/root/vggt/my_test_multiview/toaster_375_42448_85012/07.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/toaster_375_42448_85012/07.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/toaster_375_42448_85012/masks/23.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/toaster_375_42448_85012/images/23.jpg",
+      "camera_match_mse_96": 1.7471245428168913e-06,
+      "extrinsic": [
+        [
+          0.9893538951873779,
+          -0.056551020592451096,
+          0.1340925395488739,
+          0.7693406343460083
+        ],
+        [
+          0.04571649804711342,
+          0.995538055896759,
+          0.08254671841859818,
+          -1.7859396934509277
+        ],
+        [
+          -0.13816232979297638,
+          -0.07553768157958984,
+          0.9875248074531555,
+          11.088807106018066
+        ]
+      ],
+      "intrinsic": [
+        [
+          806.0876312255859,
+          0.0,
+          288.0
+        ],
+        [
+          0.0,
+          805.5171516564242,
+          511.592356693403
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1256,
+      "test_image_width": 706,
+      "frame_number": 202,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    }
+  ]
+}

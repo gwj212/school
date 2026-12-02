@@ -1,0 +1,412 @@
+{
+  "scene_id": "couch_439_62839_124007",
+  "category": "couch",
+  "mode": "geodiff_vggt_1real7target",
+  "dataset_source": "/root/datasets/co3d_legacy/co3d_completion_train/couch_439_62839_124007",
+  "input_indices": [
+    0
+  ],
+  "target_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "views": [
+    {
+      "index": 0,
+      "original_index": 0,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/couch_439_62839_124007/images/00.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/couch_439_62839_124007/images/00.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/couch_439_62839_124007/masks/00.png",
+      "extrinsic": [
+        [
+          0.9549407362937927,
+          0.19987143576145172,
+          -0.21940739452838898,
+          -4.707919120788574
+        ],
+        [
+          -0.20067225396633148,
+          0.9794767498970032,
+          0.01886586844921112,
+          -0.9762338995933533
+        ],
+        [
+          0.21867519617080688,
+          0.026013189926743507,
+          0.9754509329795837,
+          4.438183784484863
+        ]
+      ],
+      "intrinsic": [
+        [
+          916.1701112985611,
+          0.0,
+          287.5
+        ],
+        [
+          0.0,
+          916.7345071185856,
+          512.2719065386502
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 1,
+      "co3d_path": "couch/439_62839_124007/images/frame000001.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 1,
+      "original_index": 4,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/couch_439_62839_124007/images/04.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/couch_439_62839_124007/images/04.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/couch_439_62839_124007/masks/04.png",
+      "extrinsic": [
+        [
+          0.999245822429657,
+          -0.02937893755733967,
+          0.025389831513166428,
+          -2.1335220336914062
+        ],
+        [
+          0.02841237187385559,
+          0.9988878965377808,
+          0.03762605041265488,
+          -1.0769189596176147
+        ],
+        [
+          -0.026467008516192436,
+          -0.036876291036605835,
+          0.998969316482544,
+          4.811258792877197
+        ]
+      ],
+      "intrinsic": [
+        [
+          918.0975377559662,
+          0.0,
+          287.2282608630485
+        ],
+        [
+          0.0,
+          918.6631209443872,
+          511.72809346134966
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 26,
+      "co3d_path": "couch/439_62839_124007/images/frame000026.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 2,
+      "original_index": 9,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/couch_439_62839_124007/images/09.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/couch_439_62839_124007/images/09.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/couch_439_62839_124007/masks/09.png",
+      "extrinsic": [
+        [
+          0.8679971098899841,
+          0.32137754559516907,
+          -0.3785465657711029,
+          0.11110146343708038
+        ],
+        [
+          -0.326696515083313,
+          0.9436939358711243,
+          0.05206860229372978,
+          -0.5929272770881653
+        ],
+        [
+          0.3739657700061798,
+          0.07847445458173752,
+          0.9241165518760681,
+          3.919299602508545
+        ]
+      ],
+      "intrinsic": [
+        [
+          920.341232419014,
+          0.0,
+          287.5
+        ],
+        [
+          0.0,
+          920.9081978091393,
+          512.2719065386502
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 59,
+      "co3d_path": "couch/439_62839_124007/images/frame000059.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 3,
+      "original_index": 13,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/couch_439_62839_124007/images/13.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/couch_439_62839_124007/images/13.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/couch_439_62839_124007/masks/13.png",
+      "extrinsic": [
+        [
+          0.753257691860199,
+          0.42516863346099854,
+          -0.5018311142921448,
+          0.5279363989830017
+        ],
+        [
+          -0.44806650280952454,
+          0.8902590274810791,
+          0.08170213550329208,
+          -0.5959582328796387
+        ],
+        [
+          0.4814968705177307,
+          0.1633109450340271,
+          0.8610982894897461,
+          2.8904078006744385
+        ]
+      ],
+      "intrinsic": [
+        [
+          918.2785660028458,
+          0.0,
+          287.7717391369515
+        ],
+        [
+          0.0,
+          918.8442607115888,
+          512.2719065386502
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 84,
+      "co3d_path": "couch/439_62839_124007/images/frame000084.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 4,
+      "original_index": 18,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/couch_439_62839_124007/images/18.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/couch_439_62839_124007/images/18.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/couch_439_62839_124007/masks/18.png",
+      "extrinsic": [
+        [
+          0.41302213072776794,
+          0.44644829630851746,
+          -0.7937862873077393,
+          0.34283512830734253
+        ],
+        [
+          -0.5250478386878967,
+          0.8288992643356323,
+          0.19300447404384613,
+          -0.39250653982162476
+        ],
+        [
+          0.7441353797912598,
+          0.3370606601238251,
+          0.576760470867157,
+          3.469905138015747
+        ]
+      ],
+      "intrinsic": [
+        [
+          914.6372318267822,
+          0.0,
+          287.5
+        ],
+        [
+          0.0,
+          915.2006833344396,
+          511.72809346134966
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 117,
+      "co3d_path": "couch/439_62839_124007/images/frame000117.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 5,
+      "original_index": 22,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/couch_439_62839_124007/images/22.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/couch_439_62839_124007/images/22.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/couch_439_62839_124007/masks/22.png",
+      "extrinsic": [
+        [
+          -0.3852591812610626,
+          0.5393940806388855,
+          -0.7487518787384033,
+          0.5122261643409729
+        ],
+        [
+          -0.6381600499153137,
+          0.4303649663925171,
+          0.6383868455886841,
+          -0.764423668384552
+        ],
+        [
+          0.6665786504745483,
+          0.7237679362297058,
+          0.17841771245002747,
+          3.4327890872955322
+        ]
+      ],
+      "intrinsic": [
+        [
+          926.0806709527969,
+          0.0,
+          287.7717391369515
+        ],
+        [
+          0.0,
+          926.6511720565171,
+          511.99999999999994
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 142,
+      "co3d_path": "couch/439_62839_124007/images/frame000142.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 6,
+      "original_index": 27,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/couch_439_62839_124007/images/27.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/couch_439_62839_124007/images/27.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/couch_439_62839_124007/masks/27.png",
+      "extrinsic": [
+        [
+          -0.5456457734107971,
+          0.4664701521396637,
+          -0.6961869597434998,
+          1.7387014627456665
+        ],
+        [
+          -0.5232831239700317,
+          0.4592309296131134,
+          0.7178312540054321,
+          0.858948290348053
+        ],
+        [
+          0.654557466506958,
+          0.7559844851493835,
+          -0.0064814588986337185,
+          1.9112876653671265
+        ]
+      ],
+      "intrinsic": [
+        [
+          918.3787107467651,
+          0.0,
+          287.7717391369515
+        ],
+        [
+          0.0,
+          918.9444671484997,
+          511.72809346134966
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 175,
+      "co3d_path": "couch/439_62839_124007/images/frame000175.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 7,
+      "original_index": 31,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/couch_439_62839_124007/images/31.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/couch_439_62839_124007/images/31.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/couch_439_62839_124007/masks/31.png",
+      "extrinsic": [
+        [
+          -0.5341063737869263,
+          0.4402247965335846,
+          -0.7217565774917603,
+          3.3518922328948975
+        ],
+        [
+          -0.6290750503540039,
+          0.36340010166168213,
+          0.6871716976165771,
+          2.5516037940979004
+        ],
+        [
+          0.5647964477539062,
+          0.8210617899894714,
+          0.08284012228250504,
+          -0.3839617669582367
+        ]
+      ],
+      "intrinsic": [
+        [
+          919.9900060892105,
+          0.0,
+          287.2282608630485
+        ],
+        [
+          0.0,
+          920.5567551104868,
+          511.99999999999994
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 201,
+      "co3d_path": "couch/439_62839_124007/images/frame000202.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    }
+  ]
+}

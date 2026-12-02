@@ -1,0 +1,412 @@
+{
+  "scene_id": "bottle_575_84794_167781",
+  "category": "bottle",
+  "mode": "geodiff_vggt_1real7target",
+  "dataset_source": "/root/datasets/co3d_legacy/co3d_completion_train/bottle_575_84794_167781",
+  "input_indices": [
+    0
+  ],
+  "target_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "views": [
+    {
+      "index": 0,
+      "original_index": 0,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/bottle_575_84794_167781/images/00.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/bottle_575_84794_167781/images/00.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/bottle_575_84794_167781/masks/00.png",
+      "extrinsic": [
+        [
+          0.15545007586479187,
+          -0.6699743866920471,
+          0.7259266972541809,
+          -0.5518988370895386
+        ],
+        [
+          0.6552200317382812,
+          0.619875431060791,
+          0.4317883253097534,
+          -0.3625391721725464
+        ],
+        [
+          -0.7392712831497192,
+          0.4085201621055603,
+          0.5353403091430664,
+          11.234935760498047
+        ]
+      ],
+      "intrinsic": [
+        [
+          905.4263329275967,
+          0.0,
+          512.2713301512193
+        ],
+        [
+          0.0,
+          905.7996826171875,
+          288.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 576,
+      "width": 1024,
+      "frame_number": 1,
+      "co3d_path": "bottle/575_84794_167781/images/frame000001.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 1,
+      "original_index": 4,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/bottle_575_84794_167781/images/04.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/bottle_575_84794_167781/images/04.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/bottle_575_84794_167781/masks/04.png",
+      "extrinsic": [
+        [
+          -0.4549522399902344,
+          -0.5959900617599487,
+          0.6616753935813904,
+          -0.5447626709938049
+        ],
+        [
+          0.5853623151779175,
+          0.3598002791404724,
+          0.7265636324882507,
+          -0.07677268236875534
+        ],
+        [
+          -0.6710956692695618,
+          0.7178716063499451,
+          0.18517817556858063,
+          12.137042999267578
+        ]
+      ],
+      "intrinsic": [
+        [
+          909.681093993235,
+          0.0,
+          512.0
+        ],
+        [
+          0.0,
+          910.0561981201172,
+          288.27144203335047
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 576,
+      "width": 1024,
+      "frame_number": 26,
+      "co3d_path": "bottle/575_84794_167781/images/frame000026.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 2,
+      "original_index": 9,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/bottle_575_84794_167781/images/09.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/bottle_575_84794_167781/images/09.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/bottle_575_84794_167781/masks/09.png",
+      "extrinsic": [
+        [
+          -0.996589720249176,
+          -0.04563199728727341,
+          0.0687502771615982,
+          -0.16028262674808502
+        ],
+        [
+          0.06405018270015717,
+          0.09749992936849594,
+          0.9931723475456238,
+          0.4429912567138672
+        ],
+        [
+          -0.05202358588576317,
+          0.9941888451576233,
+          -0.09424468874931335,
+          12.36185359954834
+        ]
+      ],
+      "intrinsic": [
+        [
+          916.96333135899,
+          0.0,
+          512.0
+        ],
+        [
+          0.0,
+          917.341438293457,
+          288.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 576,
+      "width": 1024,
+      "frame_number": 59,
+      "co3d_path": "bottle/575_84794_167781/images/frame000059.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 3,
+      "original_index": 13,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/bottle_575_84794_167781/images/13.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/bottle_575_84794_167781/images/13.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/bottle_575_84794_167781/masks/13.png",
+      "extrinsic": [
+        [
+          -0.5782679319381714,
+          0.5924049615859985,
+          -0.5609478950500488,
+          0.03199738264083862
+        ],
+        [
+          -0.5582708120346069,
+          0.21405711770057678,
+          0.8015692234039307,
+          0.1429126113653183
+        ],
+        [
+          0.594928503036499,
+          0.7766826152801514,
+          0.20694003999233246,
+          12.416545867919922
+        ]
+      ],
+      "intrinsic": [
+        [
+          915.6628117159554,
+          0.0,
+          512.0
+        ],
+        [
+          0.0,
+          916.0403823852539,
+          288.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 576,
+      "width": 1024,
+      "frame_number": 84,
+      "co3d_path": "bottle/575_84794_167781/images/frame000084.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 4,
+      "original_index": 18,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/bottle_575_84794_167781/images/18.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/bottle_575_84794_167781/images/18.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/bottle_575_84794_167781/masks/18.png",
+      "extrinsic": [
+        [
+          0.63014155626297,
+          0.6146214604377747,
+          -0.4745124578475952,
+          0.16905713081359863
+        ],
+        [
+          -0.6064077019691467,
+          0.7712161540985107,
+          0.19363722205162048,
+          0.31660932302474976
+        ],
+        [
+          0.4849652349948883,
+          0.16572915017604828,
+          0.8586865067481995,
+          13.146940231323242
+        ]
+      ],
+      "intrinsic": [
+        [
+          890.9514285008239,
+          0.0,
+          512.0
+        ],
+        [
+          0.0,
+          891.3188095092773,
+          288.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 576,
+      "width": 1024,
+      "frame_number": 117,
+      "co3d_path": "bottle/575_84794_167781/images/frame000117.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 5,
+      "original_index": 22,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/bottle_575_84794_167781/images/22.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/bottle_575_84794_167781/images/22.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/bottle_575_84794_167781/masks/22.png",
+      "extrinsic": [
+        [
+          0.9436990022659302,
+          0.29670634865760803,
+          -0.14627887308597565,
+          -0.6633325219154358
+        ],
+        [
+          -0.29975512623786926,
+          0.9540153741836548,
+          0.001256353803910315,
+          0.046505156904459
+        ],
+        [
+          0.1399250477552414,
+          0.04266222193837166,
+          0.9892426133155823,
+          12.543281555175781
+        ]
+      ],
+      "intrinsic": [
+        [
+          894.882157835685,
+          0.0,
+          511.7286698487807
+        ],
+        [
+          0.0,
+          895.2511596679688,
+          288.27144203335047
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 576,
+      "width": 1024,
+      "frame_number": 142,
+      "co3d_path": "bottle/575_84794_167781/images/frame000142.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 6,
+      "original_index": 27,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/bottle_575_84794_167781/images/27.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/bottle_575_84794_167781/images/27.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/bottle_575_84794_167781/masks/27.png",
+      "extrinsic": [
+        [
+          0.7683648467063904,
+          -0.3682378828525543,
+          0.5234656929969788,
+          -0.3589092493057251
+        ],
+        [
+          0.38682299852371216,
+          0.9188026785850525,
+          0.07854720205068588,
+          -0.2165253460407257
+        ],
+        [
+          -0.5098857283592224,
+          0.14213566482067108,
+          0.8484185338020325,
+          13.713386535644531
+        ]
+      ],
+      "intrinsic": [
+        [
+          908.7201178732156,
+          0.0,
+          511.7286698487807
+        ],
+        [
+          0.0,
+          909.0948257446289,
+          288.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 576,
+      "width": 1024,
+      "frame_number": 175,
+      "co3d_path": "bottle/575_84794_167781/images/frame000175.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 7,
+      "original_index": 31,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/bottle_575_84794_167781/images/31.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/bottle_575_84794_167781/images/31.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/bottle_575_84794_167781/masks/31.png",
+      "extrinsic": [
+        [
+          -0.0753425732254982,
+          -0.6579387187957764,
+          0.7492930889129639,
+          0.3190710246562958
+        ],
+        [
+          0.7064145803451538,
+          0.49512824416160583,
+          0.5057928562164307,
+          0.35716521739959717
+        ],
+        [
+          -0.7037768959999084,
+          0.5674193501472473,
+          0.4274732768535614,
+          12.492411613464355
+        ]
+      ],
+      "intrinsic": [
+        [
+          918.5189719389657,
+          0.0,
+          512.0
+        ],
+        [
+          0.0,
+          918.8977203369141,
+          288.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 576,
+      "width": 1024,
+      "frame_number": 201,
+      "co3d_path": "bottle/575_84794_167781/images/frame000201.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    }
+  ]
+}

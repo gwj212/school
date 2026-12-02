@@ -1,0 +1,438 @@
+{
+  "scene_id": "car_340_35293_64566",
+  "category": "car",
+  "mode": "my_test_multiview_8_mvgen_1real7gen",
+  "dataset_source": "/root/vggt/my_test_multiview/car_340_35293_64566",
+  "camera_source": "/root/datasets/co3d_legacy/co3d_completion_test/car_340_35293_64566",
+  "camera_mapping_note": "my_test_multiview stores RGB only; cameras are recovered by minimum-MSE monotonic matching to the 24-frame completion-test copy of the same CO3D sequence.",
+  "input_indices": [
+    0
+  ],
+  "target_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "views": [
+    {
+      "index": 0,
+      "original_index": 0,
+      "image": "/root/vggt/my_test_multiview/car_340_35293_64566/00.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/car_340_35293_64566/00.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/car_340_35293_64566/masks/00.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/car_340_35293_64566/images/00.jpg",
+      "camera_match_mse_96": 1.8033039168585674e-06,
+      "extrinsic": [
+        [
+          -0.9872534871101379,
+          0.11632204055786133,
+          0.10862666368484497,
+          -0.40070393681526184
+        ],
+        [
+          0.15913379192352295,
+          0.7101031541824341,
+          0.6858789324760437,
+          -1.4082155227661133
+        ],
+        [
+          0.0026466967537999153,
+          0.6944225430488586,
+          -0.7195625901222229,
+          4.981906890869141
+        ]
+      ],
+      "intrinsic": [
+        [
+          918.4244842529298,
+          0.0,
+          288.26941066235304
+        ],
+        [
+          0.0,
+          917.6733484438666,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1902,
+      "test_image_width": 1069,
+      "frame_number": 1,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 1,
+      "original_index": 3,
+      "image": "/root/vggt/my_test_multiview/car_340_35293_64566/01.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/car_340_35293_64566/01.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/car_340_35293_64566/masks/03.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/car_340_35293_64566/images/03.jpg",
+      "camera_match_mse_96": 0.03122863918542862,
+      "extrinsic": [
+        [
+          -0.864805281162262,
+          0.34093672037124634,
+          -0.36861085891723633,
+          -0.1090778261423111
+        ],
+        [
+          0.0011915360810235143,
+          0.7355189919471741,
+          0.6775030493736267,
+          -1.0112401247024536
+        ],
+        [
+          0.5021059513092041,
+          0.5854690074920654,
+          -0.6364869475364685,
+          3.964085340499878
+        ]
+      ],
+      "intrinsic": [
+        [
+          926.4155960083009,
+          0.0,
+          288.0
+        ],
+        [
+          0.0,
+          925.6579246480883,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1902,
+      "test_image_width": 1069,
+      "frame_number": 27,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 2,
+      "original_index": 7,
+      "image": "/root/vggt/my_test_multiview/car_340_35293_64566/02.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/car_340_35293_64566/02.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/car_340_35293_64566/masks/07.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/car_340_35293_64566/images/07.jpg",
+      "camera_match_mse_96": 0.029949136078357697,
+      "extrinsic": [
+        [
+          -0.3888436555862427,
+          0.48031705617904663,
+          -0.786190927028656,
+          -1.4956464767456055
+        ],
+        [
+          -0.21045775711536407,
+          0.78447425365448,
+          0.5833590030670166,
+          -0.5740829706192017
+        ],
+        [
+          0.8969438076019287,
+          0.3922954201698303,
+          -0.2039513736963272,
+          2.8296449184417725
+        ]
+      ],
+      "intrinsic": [
+        [
+          917.7545242309571,
+          0.0,
+          288.26941066235304
+        ],
+        [
+          0.0,
+          917.0039363504083,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1902,
+      "test_image_width": 1069,
+      "frame_number": 62,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 3,
+      "original_index": 10,
+      "image": "/root/vggt/my_test_multiview/car_340_35293_64566/03.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/car_340_35293_64566/03.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/car_340_35293_64566/masks/10.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/car_340_35293_64566/images/10.jpg",
+      "camera_match_mse_96": 0.015312458388507366,
+      "extrinsic": [
+        [
+          0.6428325176239014,
+          0.3264770209789276,
+          -0.6929495334625244,
+          -0.9083734154701233
+        ],
+        [
+          -0.24537700414657593,
+          0.9447212815284729,
+          0.21746672689914703,
+          -0.9276106357574463
+        ],
+        [
+          0.7256420850753784,
+          0.030239200219511986,
+          0.6874075531959534,
+          3.2859747409820557
+        ]
+      ],
+      "intrinsic": [
+        [
+          918.1748199462892,
+          0.0,
+          288.0
+        ],
+        [
+          0.0,
+          917.4238883258165,
+          512.269190324155
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1902,
+      "test_image_width": 1069,
+      "frame_number": 88,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 4,
+      "original_index": 13,
+      "image": "/root/vggt/my_test_multiview/car_340_35293_64566/04.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/car_340_35293_64566/04.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/car_340_35293_64566/masks/13.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/car_340_35293_64566/images/13.jpg",
+      "camera_match_mse_96": 0.008851433172821999,
+      "extrinsic": [
+        [
+          0.977252721786499,
+          -0.07622210681438446,
+          0.1979072242975235,
+          -0.10701465606689453
+        ],
+        [
+          0.07694555819034576,
+          0.9970270991325378,
+          0.004043557681143284,
+          -1.0946340560913086
+        ],
+        [
+          -0.19762706756591797,
+          0.011276503093540668,
+          0.980212390422821,
+          3.320488452911377
+        ]
+      ],
+      "intrinsic": [
+        [
+          918.4950714111329,
+          0.0,
+          288.0
+        ],
+        [
+          0.0,
+          917.7438778721822,
+          511.7308096758449
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1902,
+      "test_image_width": 1069,
+      "frame_number": 114,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 5,
+      "original_index": 17,
+      "image": "/root/vggt/my_test_multiview/car_340_35293_64566/05.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/car_340_35293_64566/05.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/car_340_35293_64566/masks/17.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/car_340_35293_64566/images/17.jpg",
+      "camera_match_mse_96": 0.017696818336844444,
+      "extrinsic": [
+        [
+          0.3811720311641693,
+          -0.2935572862625122,
+          0.8766595721244812,
+          -1.165404200553894
+        ],
+        [
+          0.36008328199386597,
+          0.9205077290534973,
+          0.15167583525180817,
+          -0.6962209343910217
+        ],
+        [
+          -0.85149747133255,
+          0.2578558623790741,
+          0.4565768539905548,
+          3.196533679962158
+        ]
+      ],
+      "intrinsic": [
+        [
+          918.6901473999025,
+          0.0,
+          288.0
+        ],
+        [
+          0.0,
+          917.9387943175564,
+          512.269190324155
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1902,
+      "test_image_width": 1069,
+      "frame_number": 149,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 6,
+      "original_index": 20,
+      "image": "/root/vggt/my_test_multiview/car_340_35293_64566/06.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/car_340_35293_64566/06.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/car_340_35293_64566/masks/20.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/car_340_35293_64566/images/20.jpg",
+      "camera_match_mse_96": 0.029303042218089104,
+      "extrinsic": [
+        [
+          -0.21037951111793518,
+          -0.26647788286209106,
+          0.9406008720397949,
+          -2.4796199798583984
+        ],
+        [
+          0.3944440186023712,
+          0.8572066426277161,
+          0.33107510209083557,
+          -0.38736492395401
+        ],
+        [
+          -0.8945134878158569,
+          0.4406658113002777,
+          -0.07522809505462646,
+          3.5645883083343506
+        ]
+      ],
+      "intrinsic": [
+        [
+          917.1400451660157,
+          0.0,
+          288.26941066235304
+        ],
+        [
+          0.0,
+          916.3899598387388,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1902,
+      "test_image_width": 1069,
+      "frame_number": 175,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 7,
+      "original_index": 23,
+      "image": "/root/vggt/my_test_multiview/car_340_35293_64566/07.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/car_340_35293_64566/07.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/car_340_35293_64566/masks/23.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/car_340_35293_64566/images/23.jpg",
+      "camera_match_mse_96": 1.8155411680709221e-06,
+      "extrinsic": [
+        [
+          -0.8546438217163086,
+          -0.052846167236566544,
+          0.5165183544158936,
+          -1.6935101747512817
+        ],
+        [
+          0.2471926510334015,
+          0.8334166407585144,
+          0.49427974224090576,
+          -0.5113742351531982
+        ],
+        [
+          -0.456595778465271,
+          0.5501126646995544,
+          -0.6992112398147583,
+          6.000456809997559
+        ]
+      ],
+      "intrinsic": [
+        [
+          921.0678634643556,
+          0.0,
+          287.73058933764696
+        ],
+        [
+          0.0,
+          920.3145657608561,
+          511.7308096758449
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1902,
+      "test_image_width": 1069,
+      "frame_number": 202,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    }
+  ]
+}

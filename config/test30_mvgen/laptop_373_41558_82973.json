@@ -1,0 +1,438 @@
+{
+  "scene_id": "laptop_373_41558_82973",
+  "category": "laptop",
+  "mode": "my_test_multiview_8_mvgen_1real7gen",
+  "dataset_source": "/root/vggt/my_test_multiview/laptop_373_41558_82973",
+  "camera_source": "/root/datasets/co3d_legacy/co3d_completion_test/laptop_373_41558_82973",
+  "camera_mapping_note": "my_test_multiview stores RGB only; cameras are recovered by minimum-MSE monotonic matching to the 24-frame completion-test copy of the same CO3D sequence.",
+  "input_indices": [
+    0
+  ],
+  "target_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "views": [
+    {
+      "index": 0,
+      "original_index": 0,
+      "image": "/root/vggt/my_test_multiview/laptop_373_41558_82973/00.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/laptop_373_41558_82973/00.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/laptop_373_41558_82973/masks/00.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/laptop_373_41558_82973/images/00.jpg",
+      "camera_match_mse_96": 1.6097355910460465e-06,
+      "extrinsic": [
+        [
+          0.9849589467048645,
+          0.04459410533308983,
+          -0.166934996843338,
+          -0.355560302734375
+        ],
+        [
+          -0.045459259301424026,
+          0.9989652633666992,
+          -0.001363055664114654,
+          -0.14083728194236755
+        ],
+        [
+          0.16670148074626923,
+          0.008931295946240425,
+          0.9859669804573059,
+          8.690847396850586
+        ]
+      ],
+      "intrinsic": [
+        [
+          862.0306015014648,
+          0.0,
+          287.5
+        ],
+        [
+          0.0,
+          862.695456861413,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "test_image_height": 1840,
+      "test_image_width": 1034,
+      "frame_number": 1,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 1,
+      "original_index": 4,
+      "image": "/root/vggt/my_test_multiview/laptop_373_41558_82973/01.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/laptop_373_41558_82973/01.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/laptop_373_41558_82973/masks/04.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/laptop_373_41558_82973/images/04.jpg",
+      "camera_match_mse_96": 0.0214347206056118,
+      "extrinsic": [
+        [
+          0.6581918597221375,
+          -0.22888994216918945,
+          0.7172118425369263,
+          0.9257261157035828
+        ],
+        [
+          0.27656838297843933,
+          0.9595632553100586,
+          0.052424293011426926,
+          -0.020106438547372818
+        ],
+        [
+          -0.7002095580101013,
+          0.16385288536548615,
+          0.6948804259300232,
+          8.507094383239746
+        ]
+      ],
+      "intrinsic": [
+        [
+          855.6924879550934,
+          0.0,
+          287.5
+        ],
+        [
+          0.0,
+          856.3524549401325,
+          512.2782608775017
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "test_image_height": 1840,
+      "test_image_width": 1034,
+      "frame_number": 35,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 2,
+      "original_index": 7,
+      "image": "/root/vggt/my_test_multiview/laptop_373_41558_82973/02.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/laptop_373_41558_82973/02.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/laptop_373_41558_82973/masks/07.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/laptop_373_41558_82973/images/07.jpg",
+      "camera_match_mse_96": 0.02114875614643097,
+      "extrinsic": [
+        [
+          -0.2327622026205063,
+          -0.2999378740787506,
+          0.9251264929771423,
+          1.160220980644226
+        ],
+        [
+          0.28841137886047363,
+          0.8871734142303467,
+          0.36019742488861084,
+          0.46227896213531494
+        ],
+        [
+          -0.9287844896316528,
+          0.3506573736667633,
+          -0.11999493837356567,
+          7.531650066375732
+        ]
+      ],
+      "intrinsic": [
+        [
+          853.6045283079147,
+          0.0,
+          287.7780464295938
+        ],
+        [
+          0.0,
+          854.2628849195397,
+          511.7217391224983
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "test_image_height": 1840,
+      "test_image_width": 1034,
+      "frame_number": 62,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 3,
+      "original_index": 10,
+      "image": "/root/vggt/my_test_multiview/laptop_373_41558_82973/03.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/laptop_373_41558_82973/03.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/laptop_373_41558_82973/masks/10.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/laptop_373_41558_82973/images/10.jpg",
+      "camera_match_mse_96": 0.002387463115155697,
+      "extrinsic": [
+        [
+          -0.940687894821167,
+          -0.11601115018129349,
+          0.3188222646713257,
+          1.1425906419754028
+        ],
+        [
+          0.08493943512439728,
+          0.8292652368545532,
+          0.5523626208305359,
+          0.9039709568023682
+        ],
+        [
+          -0.3284684419631958,
+          0.5466814637184143,
+          -0.7702258825302124,
+          7.672966003417969
+        ]
+      ],
+      "intrinsic": [
+        [
+          857.5507521629333,
+          0.0,
+          287.2219535704062
+        ],
+        [
+          0.0,
+          858.2121523649796,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "test_image_height": 1840,
+      "test_image_width": 1034,
+      "frame_number": 88,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 4,
+      "original_index": 13,
+      "image": "/root/vggt/my_test_multiview/laptop_373_41558_82973/04.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/laptop_373_41558_82973/04.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/laptop_373_41558_82973/masks/13.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/laptop_373_41558_82973/images/13.jpg",
+      "camera_match_mse_96": 0.009868904016911983,
+      "extrinsic": [
+        [
+          -0.918938398361206,
+          0.10383106023073196,
+          -0.38048824667930603,
+          -0.6700823307037354
+        ],
+        [
+          -0.14335158467292786,
+          0.8108134269714355,
+          0.5674785375595093,
+          0.9729946255683899
+        ],
+        [
+          0.36742687225341797,
+          0.5760214328765869,
+          -0.7302032709121704,
+          6.931350231170654
+        ]
+      ],
+      "intrinsic": [
+        [
+          842.7681267261505,
+          0.0,
+          287.5
+        ],
+        [
+          0.0,
+          843.4181255838146,
+          511.7217391224983
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "test_image_height": 1840,
+      "test_image_width": 1034,
+      "frame_number": 114,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 5,
+      "original_index": 17,
+      "image": "/root/vggt/my_test_multiview/laptop_373_41558_82973/05.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/laptop_373_41558_82973/05.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/laptop_373_41558_82973/masks/17.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/laptop_373_41558_82973/images/17.jpg",
+      "camera_match_mse_96": 0.03628465160727501,
+      "extrinsic": [
+        [
+          0.07116112858057022,
+          0.31408053636550903,
+          -0.9467256665229797,
+          -0.600905179977417
+        ],
+        [
+          -0.3198018968105316,
+          0.9062109589576721,
+          0.27660152316093445,
+          1.2697207927703857
+        ],
+        [
+          0.9448083639144897,
+          0.28308141231536865,
+          0.1649305522441864,
+          6.765505790710449
+        ]
+      ],
+      "intrinsic": [
+        [
+          863.9285534620285,
+          0.0,
+          287.5
+        ],
+        [
+          0.0,
+          864.5948726488197,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "test_image_height": 1840,
+      "test_image_width": 1034,
+      "frame_number": 149,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 6,
+      "original_index": 19,
+      "image": "/root/vggt/my_test_multiview/laptop_373_41558_82973/06.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/laptop_373_41558_82973/06.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/laptop_373_41558_82973/masks/19.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/laptop_373_41558_82973/images/19.jpg",
+      "camera_match_mse_96": 0.023505667224526405,
+      "extrinsic": [
+        [
+          0.7787678837776184,
+          0.160471111536026,
+          -0.6064400672912598,
+          -0.26725468039512634
+        ],
+        [
+          -0.1808570772409439,
+          0.9831137657165527,
+          0.027893394231796265,
+          0.9160236120223999
+        ],
+        [
+          0.6006757020950317,
+          0.087956503033638,
+          0.7946397662162781,
+          8.505617141723633
+        ]
+      ],
+      "intrinsic": [
+        [
+          857.5872182846069,
+          0.0,
+          287.7780464295938
+        ],
+        [
+          0.0,
+          858.2486466117527,
+          512.2782608775017
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "test_image_height": 1840,
+      "test_image_width": 1034,
+      "frame_number": 167,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 7,
+      "original_index": 23,
+      "image": "/root/vggt/my_test_multiview/laptop_373_41558_82973/07.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/laptop_373_41558_82973/07.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/laptop_373_41558_82973/masks/23.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/laptop_373_41558_82973/images/23.jpg",
+      "camera_match_mse_96": 1.635878334127483e-06,
+      "extrinsic": [
+        [
+          0.9999103546142578,
+          -0.013385772705078125,
+          -0.00025658559752628207,
+          -0.2411741465330124
+        ],
+        [
+          0.013388188555836678,
+          0.9997723698616028,
+          0.016611019149422646,
+          0.8274911046028137
+        ],
+        [
+          3.417587504372932e-05,
+          -0.016612965613603592,
+          0.999862015247345,
+          9.853623390197754
+        ]
+      ],
+      "intrinsic": [
+        [
+          860.6453001499176,
+          0.0,
+          287.2219535704062
+        ],
+        [
+          0.0,
+          861.3090870732847,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "test_image_height": 1840,
+      "test_image_width": 1034,
+      "frame_number": 202,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    }
+  ]
+}

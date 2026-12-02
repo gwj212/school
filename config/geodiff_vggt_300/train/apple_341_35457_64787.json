@@ -1,0 +1,412 @@
+{
+  "scene_id": "apple_341_35457_64787",
+  "category": "apple",
+  "mode": "geodiff_vggt_1real7target",
+  "dataset_source": "/root/datasets/co3d_legacy/co3d_completion_train/apple_341_35457_64787",
+  "input_indices": [
+    0
+  ],
+  "target_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "views": [
+    {
+      "index": 0,
+      "original_index": 0,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/apple_341_35457_64787/images/00.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/apple_341_35457_64787/images/00.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/apple_341_35457_64787/masks/00.png",
+      "extrinsic": [
+        [
+          0.9982369542121887,
+          0.030434930697083473,
+          -0.0509582981467247,
+          0.48092761635780334
+        ],
+        [
+          -0.030681824311614037,
+          0.9995208978652954,
+          -0.004069619346410036,
+          -3.142845392227173
+        ],
+        [
+          0.05081002786755562,
+          0.005625938065350056,
+          0.998692512512207,
+          12.081597328186035
+        ]
+      ],
+      "intrinsic": [
+        [
+          1036.3546142578125,
+          0.0,
+          288.0
+        ],
+        [
+          0.0,
+          1036.2273761222377,
+          512.2828729383195
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "frame_number": 1,
+      "co3d_path": "apple/341_35457_64787/images/frame000001.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 1,
+      "original_index": 4,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/apple_341_35457_64787/images/04.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/apple_341_35457_64787/images/04.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/apple_341_35457_64787/masks/04.png",
+      "extrinsic": [
+        [
+          0.8070088624954224,
+          -0.44864827394485474,
+          0.38399404287338257,
+          0.9815213084220886
+        ],
+        [
+          0.4499850273132324,
+          0.8882706165313721,
+          0.09213466942310333,
+          -0.051597099751234055
+        ],
+        [
+          -0.3824266791343689,
+          0.0984380766749382,
+          0.9187272787094116,
+          11.025712966918945
+        ]
+      ],
+      "intrinsic": [
+        [
+          1054.6751403808594,
+          0.0,
+          288.0
+        ],
+        [
+          0.0,
+          1054.5456529480318,
+          512.2828729383195
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "frame_number": 27,
+      "co3d_path": "apple/341_35457_64787/images/frame000027.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 2,
+      "original_index": 9,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/apple_341_35457_64787/images/09.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/apple_341_35457_64787/images/09.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/apple_341_35457_64787/masks/09.png",
+      "extrinsic": [
+        [
+          0.03102165088057518,
+          -0.6770347356796265,
+          0.7352969646453857,
+          -0.8544958233833313
+        ],
+        [
+          0.7614962458610535,
+          0.49251824617385864,
+          0.4213659167289734,
+          -1.3169034719467163
+        ],
+        [
+          -0.6474265456199646,
+          0.5468544363975525,
+          0.530838131904602,
+          11.765320777893066
+        ]
+      ],
+      "intrinsic": [
+        [
+          1067.2638931274414,
+          0.0,
+          287.71709232777357
+        ],
+        [
+          0.0,
+          1067.132860114166,
+          512.2828729383195
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "frame_number": 61,
+      "co3d_path": "apple/341_35457_64787/images/frame000061.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 3,
+      "original_index": 13,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/apple_341_35457_64787/images/13.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/apple_341_35457_64787/images/13.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/apple_341_35457_64787/masks/13.png",
+      "extrinsic": [
+        [
+          -0.6793254613876343,
+          -0.3463202714920044,
+          0.6469769477844238,
+          -0.30789685249328613
+        ],
+        [
+          0.6039349436759949,
+          0.23698456585407257,
+          0.7609868049621582,
+          -0.9423383474349976
+        ],
+        [
+          -0.4168686866760254,
+          0.9076896905899048,
+          0.04816525802016258,
+          11.65975284576416
+        ]
+      ],
+      "intrinsic": [
+        [
+          1094.342170715332,
+          0.0,
+          287.71709232777357
+        ],
+        [
+          0.0,
+          1094.2078131744217,
+          512.2828729383195
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "frame_number": 87,
+      "co3d_path": "apple/341_35457_64787/images/frame000087.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 4,
+      "original_index": 18,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/apple_341_35457_64787/images/18.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/apple_341_35457_64787/images/18.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/apple_341_35457_64787/masks/18.png",
+      "extrinsic": [
+        [
+          -0.986907958984375,
+          0.15779370069503784,
+          0.03337471932172775,
+          0.7156875133514404
+        ],
+        [
+          0.037017714232206345,
+          0.02020389959216118,
+          0.9991103410720825,
+          -1.7859418392181396
+        ],
+        [
+          0.1569790244102478,
+          0.987265408039093,
+          -0.02578055113554001,
+          11.998741149902344
+        ]
+      ],
+      "intrinsic": [
+        [
+          1072.4309005737305,
+          0.0,
+          288.0
+        ],
+        [
+          0.0,
+          1072.2992331826226,
+          511.71712706168057
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "frame_number": 118,
+      "co3d_path": "apple/341_35457_64787/images/frame000118.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 5,
+      "original_index": 22,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/apple_341_35457_64787/images/22.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/apple_341_35457_64787/images/22.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/apple_341_35457_64787/masks/22.png",
+      "extrinsic": [
+        [
+          -0.721405565738678,
+          0.5382885932922363,
+          -0.4356826841831207,
+          -0.6210360527038574
+        ],
+        [
+          -0.4350675642490387,
+          0.13718914985656738,
+          0.8898850083351135,
+          -1.2239729166030884
+        ],
+        [
+          0.5387858748435974,
+          0.8315194249153137,
+          0.1352228820323944,
+          12.550894737243652
+        ]
+      ],
+      "intrinsic": [
+        [
+          1072.639503479004,
+          0.0,
+          288.0
+        ],
+        [
+          0.0,
+          1072.5078104767351,
+          512.2828729383195
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "frame_number": 144,
+      "co3d_path": "apple/341_35457_64787/images/frame000144.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 6,
+      "original_index": 27,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/apple_341_35457_64787/images/27.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/apple_341_35457_64787/images/27.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/apple_341_35457_64787/masks/27.png",
+      "extrinsic": [
+        [
+          0.24044086039066315,
+          0.7508607506752014,
+          -0.6151392459869385,
+          -1.8448216915130615
+        ],
+        [
+          -0.6373196244239807,
+          0.6001147627830505,
+          0.4834107458591461,
+          -0.0806315615773201
+        ],
+        [
+          0.7321283221244812,
+          0.2758086323738098,
+          0.6228304505348206,
+          11.39192008972168
+        ]
+      ],
+      "intrinsic": [
+        [
+          1092.9359893798828,
+          0.0,
+          288.0
+        ],
+        [
+          0.0,
+          1092.801804482476,
+          512.2828729383195
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "frame_number": 176,
+      "co3d_path": "apple/341_35457_64787/images/frame000176.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 7,
+      "original_index": 31,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/apple_341_35457_64787/images/31.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/apple_341_35457_64787/images/31.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/apple_341_35457_64787/masks/31.png",
+      "extrinsic": [
+        [
+          0.7031472325325012,
+          0.5164944529533386,
+          -0.4886895418167114,
+          -2.7481558322906494
+        ],
+        [
+          -0.4830376207828522,
+          0.8513244390487671,
+          0.20474715530872345,
+          -1.3588964939117432
+        ],
+        [
+          0.5217841267585754,
+          0.09208803623914719,
+          0.8480926752090454,
+          10.767956733703613
+        ]
+      ],
+      "intrinsic": [
+        [
+          1042.808464050293,
+          0.0,
+          288.28290767222643
+        ],
+        [
+          0.0,
+          1042.6804335451918,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "frame_number": 202,
+      "co3d_path": "apple/341_35457_64787/images/frame000202.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    }
+  ]
+}

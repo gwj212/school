@@ -1,0 +1,412 @@
+{
+  "scene_id": "bicycle_374_41883_83638",
+  "category": "bicycle",
+  "mode": "geodiff_vggt_1real7target",
+  "dataset_source": "/root/datasets/co3d_legacy/co3d_completion_train/bicycle_374_41883_83638",
+  "input_indices": [
+    0
+  ],
+  "target_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "views": [
+    {
+      "index": 0,
+      "original_index": 0,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/bicycle_374_41883_83638/images/00.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/bicycle_374_41883_83638/images/00.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/bicycle_374_41883_83638/masks/00.png",
+      "extrinsic": [
+        [
+          0.41170361638069153,
+          0.4577231705188751,
+          -0.7880289554595947,
+          -0.31026583909988403
+        ],
+        [
+          -0.37949123978614807,
+          0.872282862663269,
+          0.308397501707077,
+          -0.4349527955055237
+        ],
+        [
+          0.8285447955131531,
+          0.17208172380924225,
+          0.5328239798545837,
+          10.553299903869629
+        ]
+      ],
+      "intrinsic": [
+        [
+          998.7023663731711,
+          0.0,
+          511.99999999999994
+        ],
+        [
+          0.0,
+          999.5410079956055,
+          288.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 576,
+      "width": 1024,
+      "frame_number": 1,
+      "co3d_path": "bicycle/374_41883_83638/images/frame000001.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 1,
+      "original_index": 4,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/bicycle_374_41883_83638/images/04.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/bicycle_374_41883_83638/images/04.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/bicycle_374_41883_83638/masks/04.png",
+      "extrinsic": [
+        [
+          0.9020096659660339,
+          0.2080611288547516,
+          -0.3782711923122406,
+          0.32777875661849976
+        ],
+        [
+          -0.19298163056373596,
+          0.9781118035316467,
+          0.07781650125980377,
+          -0.6458354592323303
+        ],
+        [
+          0.38618209958076477,
+          0.0028081550262868404,
+          0.9224182963371277,
+          10.464966773986816
+        ]
+      ],
+      "intrinsic": [
+        [
+          1012.3000559390169,
+          0.0,
+          511.99999999999994
+        ],
+        [
+          0.0,
+          1013.1501159667969,
+          288.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 576,
+      "width": 1024,
+      "frame_number": 26,
+      "co3d_path": "bicycle/374_41883_83638/images/frame000026.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 2,
+      "original_index": 9,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/bicycle_374_41883_83638/images/09.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/bicycle_374_41883_83638/images/09.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/bicycle_374_41883_83638/masks/09.png",
+      "extrinsic": [
+        [
+          0.830376923084259,
+          -0.27441295981407166,
+          0.4849450886249542,
+          1.2351479530334473
+        ],
+        [
+          0.27345743775367737,
+          0.9590008854866028,
+          0.07441979646682739,
+          -0.7843503952026367
+        ],
+        [
+          -0.4854845404624939,
+          0.07081536948680878,
+          0.8713724613189697,
+          10.44195556640625
+        ]
+      ],
+      "intrinsic": [
+        [
+          1017.1889178328529,
+          0.0,
+          511.99999999999994
+        ],
+        [
+          0.0,
+          1018.043083190918,
+          287.72360845282674
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 576,
+      "width": 1024,
+      "frame_number": 59,
+      "co3d_path": "bicycle/374_41883_83638/images/frame000059.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 3,
+      "original_index": 13,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/bicycle_374_41883_83638/images/13.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/bicycle_374_41883_83638/images/13.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/bicycle_374_41883_83638/masks/13.png",
+      "extrinsic": [
+        [
+          0.27559253573417664,
+          -0.43572959303855896,
+          0.8568480014801025,
+          0.8592844605445862
+        ],
+        [
+          0.4619860053062439,
+          0.8417131304740906,
+          0.2794421315193176,
+          -0.4398193061351776
+        ],
+        [
+          -0.8429813981056213,
+          0.3188396096229553,
+          0.4332708418369293,
+          9.820822715759277
+        ]
+      ],
+      "intrinsic": [
+        [
+          1025.7836521646607,
+          0.0,
+          512.2761596472775
+        ],
+        [
+          0.0,
+          1026.645034790039,
+          288.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 576,
+      "width": 1024,
+      "frame_number": 85,
+      "co3d_path": "bicycle/374_41883_83638/images/frame000085.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 4,
+      "original_index": 18,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/bicycle_374_41883_83638/images/18.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/bicycle_374_41883_83638/images/18.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/bicycle_374_41883_83638/masks/18.png",
+      "extrinsic": [
+        [
+          -0.4642880856990814,
+          -0.33855846524238586,
+          0.8184220790863037,
+          0.21618883311748505
+        ],
+        [
+          0.4498380124568939,
+          0.7058571577072144,
+          0.5471850633621216,
+          -0.25724348425865173
+        ],
+        [
+          -0.7629432082176208,
+          0.6222088932991028,
+          -0.17542460560798645,
+          10.180610656738281
+        ]
+      ],
+      "intrinsic": [
+        [
+          1015.355465984653,
+          0.0,
+          512.2761596472775
+        ],
+        [
+          0.0,
+          1016.2080917358398,
+          287.72360845282674
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 576,
+      "width": 1024,
+      "frame_number": 117,
+      "co3d_path": "bicycle/374_41883_83638/images/frame000117.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 5,
+      "original_index": 22,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/bicycle_374_41883_83638/images/22.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/bicycle_374_41883_83638/images/22.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/bicycle_374_41883_83638/masks/22.png",
+      "extrinsic": [
+        [
+          -0.9338635206222534,
+          -0.05313824862241745,
+          0.3536597490310669,
+          0.7839686274528503
+        ],
+        [
+          0.2549612820148468,
+          0.5945380330085754,
+          0.7625740766525269,
+          -0.3383161127567291
+        ],
+        [
+          -0.25078603625297546,
+          0.8023096919059753,
+          -0.5416691899299622,
+          10.533995628356934
+        ]
+      ],
+      "intrinsic": [
+        [
+          1016.0462692573489,
+          0.0,
+          511.72384035272245
+        ],
+        [
+          0.0,
+          1016.8994750976562,
+          288.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 576,
+      "width": 1024,
+      "frame_number": 143,
+      "co3d_path": "bicycle/374_41883_83638/images/frame000143.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 6,
+      "original_index": 27,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/bicycle_374_41883_83638/images/27.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/bicycle_374_41883_83638/images/27.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/bicycle_374_41883_83638/masks/27.png",
+      "extrinsic": [
+        [
+          -0.8356480598449707,
+          0.3149459660053253,
+          -0.45000147819519043,
+          1.3039793968200684
+        ],
+        [
+          -0.18033720552921295,
+          0.6165435314178467,
+          0.7663893103599548,
+          -0.39186790585517883
+        ],
+        [
+          0.5188167095184326,
+          0.7215837836265564,
+          -0.4584169089794159,
+          11.098334312438965
+        ]
+      ],
+      "intrinsic": [
+        [
+          1030.7861271501229,
+          0.0,
+          511.99999999999994
+        ],
+        [
+          0.0,
+          1031.651710510254,
+          288.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 576,
+      "width": 1024,
+      "frame_number": 176,
+      "co3d_path": "bicycle/374_41883_83638/images/frame000176.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 7,
+      "original_index": 31,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/bicycle_374_41883_83638/images/31.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/bicycle_374_41883_83638/images/31.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/bicycle_374_41883_83638/masks/31.png",
+      "extrinsic": [
+        [
+          -0.23918329179286957,
+          0.3860691785812378,
+          -0.890921950340271,
+          1.231496810913086
+        ],
+        [
+          -0.4002726674079895,
+          0.7967574596405029,
+          0.45272430777549744,
+          -0.41652047634124756
+        ],
+        [
+          0.8846316337585449,
+          0.4648957848548889,
+          -0.036038149148225784,
+          11.696135520935059
+        ]
+      ],
+      "intrinsic": [
+        [
+          1028.5481001803532,
+          0.0,
+          511.99999999999994
+        ],
+        [
+          0.0,
+          1029.4118041992188,
+          288.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 576,
+      "width": 1024,
+      "frame_number": 202,
+      "co3d_path": "bicycle/374_41883_83638/images/frame000202.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    }
+  ]
+}

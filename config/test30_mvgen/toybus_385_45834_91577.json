@@ -1,0 +1,438 @@
+{
+  "scene_id": "toybus_385_45834_91577",
+  "category": "toybus",
+  "mode": "my_test_multiview_8_mvgen_1real7gen",
+  "dataset_source": "/root/vggt/my_test_multiview/toybus_385_45834_91577",
+  "camera_source": "/root/datasets/co3d_legacy/co3d_completion_test/toybus_385_45834_91577",
+  "camera_mapping_note": "my_test_multiview stores RGB only; cameras are recovered by minimum-MSE monotonic matching to the 24-frame completion-test copy of the same CO3D sequence.",
+  "input_indices": [
+    0
+  ],
+  "target_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "views": [
+    {
+      "index": 0,
+      "original_index": 0,
+      "image": "/root/vggt/my_test_multiview/toybus_385_45834_91577/00.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/toybus_385_45834_91577/00.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/toybus_385_45834_91577/masks/00.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/toybus_385_45834_91577/images/00.jpg",
+      "camera_match_mse_96": 1.8116475075657945e-06,
+      "extrinsic": [
+        [
+          -0.9989180564880371,
+          -0.02116013877093792,
+          -0.041411906480789185,
+          -1.307346224784851
+        ],
+        [
+          -0.02571592479944229,
+          -0.4906163513660431,
+          0.8709961175918579,
+          -4.376311779022217
+        ],
+        [
+          -0.03874775767326355,
+          0.8711187243461609,
+          0.4895413815975189,
+          19.610177993774414
+        ]
+      ],
+      "intrinsic": [
+        [
+          1010.7853088378906,
+          0.0,
+          288.0
+        ],
+        [
+          0.0,
+          1010.3686865001491,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1887,
+      "test_image_width": 1061,
+      "frame_number": 1,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 1,
+      "original_index": 3,
+      "image": "/root/vggt/my_test_multiview/toybus_385_45834_91577/01.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/toybus_385_45834_91577/01.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/toybus_385_45834_91577/masks/03.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/toybus_385_45834_91577/images/03.jpg",
+      "camera_match_mse_96": 0.012951930053532124,
+      "extrinsic": [
+        [
+          -0.7341232895851135,
+          0.5922341346740723,
+          -0.33214712142944336,
+          -0.03046257607638836
+        ],
+        [
+          -0.5690702795982361,
+          -0.26976239681243896,
+          0.7767800688743591,
+          -2.8406291007995605
+        ],
+        [
+          0.37043485045433044,
+          0.7592673897743225,
+          0.5350617170333862,
+          20.36362075805664
+        ]
+      ],
+      "intrinsic": [
+        [
+          1014.7388076782227,
+          0.0,
+          288.0
+        ],
+        [
+          0.0,
+          1014.3205557996531,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1887,
+      "test_image_width": 1061,
+      "frame_number": 27,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 2,
+      "original_index": 7,
+      "image": "/root/vggt/my_test_multiview/toybus_385_45834_91577/02.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/toybus_385_45834_91577/02.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/toybus_385_45834_91577/masks/07.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/toybus_385_45834_91577/images/07.jpg",
+      "camera_match_mse_96": 0.012041181325912476,
+      "extrinsic": [
+        [
+          0.2610320746898651,
+          0.8305260539054871,
+          -0.49202510714530945,
+          0.9284588098526001
+        ],
+        [
+          -0.8129299283027649,
+          0.4639939069747925,
+          0.3519297242164612,
+          -0.8804681301116943
+        ],
+        [
+          0.52058345079422,
+          0.30811700224876404,
+          0.7962768077850342,
+          18.7122802734375
+        ]
+      ],
+      "intrinsic": [
+        [
+          1003.4445190429688,
+          0.0,
+          288.0
+        ],
+        [
+          0.0,
+          1003.030922409082,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1887,
+      "test_image_width": 1061,
+      "frame_number": 62,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 3,
+      "original_index": 10,
+      "image": "/root/vggt/my_test_multiview/toybus_385_45834_91577/03.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/toybus_385_45834_91577/03.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/toybus_385_45834_91577/masks/10.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/toybus_385_45834_91577/images/10.jpg",
+      "camera_match_mse_96": 0.004192429129034281,
+      "extrinsic": [
+        [
+          0.9141718745231628,
+          0.31035810708999634,
+          -0.2607060372829437,
+          1.2582811117172241
+        ],
+        [
+          -0.3147794306278229,
+          0.9488158226013184,
+          0.02573850378394127,
+          0.5991324782371521
+        ],
+        [
+          0.25535017251968384,
+          0.058535486459732056,
+          0.9650750756263733,
+          17.309621810913086
+        ]
+      ],
+      "intrinsic": [
+        [
+          986.6884460449219,
+          0.0,
+          288.0
+        ],
+        [
+          0.0,
+          986.2817558769708,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1887,
+      "test_image_width": 1061,
+      "frame_number": 88,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 4,
+      "original_index": 13,
+      "image": "/root/vggt/my_test_multiview/toybus_385_45834_91577/04.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/toybus_385_45834_91577/04.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/toybus_385_45834_91577/masks/13.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/toybus_385_45834_91577/images/13.jpg",
+      "camera_match_mse_96": 0.011134319007396698,
+      "extrinsic": [
+        [
+          0.9899285435676575,
+          -0.14073634147644043,
+          0.015322122722864151,
+          -0.4103710651397705
+        ],
+        [
+          0.14097782969474792,
+          0.9898831248283386,
+          -0.016018718481063843,
+          0.08420762419700623
+        ],
+        [
+          -0.012912695296108723,
+          0.018017465248703957,
+          0.9997543096542358,
+          18.16220474243164
+        ]
+      ],
+      "intrinsic": [
+        [
+          989.3800277709961,
+          0.0,
+          288.27144203335047
+        ],
+        [
+          0.0,
+          988.9722281952794,
+          512.2713301512193
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1887,
+      "test_image_width": 1061,
+      "frame_number": 114,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 5,
+      "original_index": 16,
+      "image": "/root/vggt/my_test_multiview/toybus_385_45834_91577/05.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/toybus_385_45834_91577/05.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/toybus_385_45834_91577/masks/16.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/toybus_385_45834_91577/images/16.jpg",
+      "camera_match_mse_96": 0.01846615970134735,
+      "extrinsic": [
+        [
+          0.5404272675514221,
+          -0.7703174352645874,
+          0.33845147490501404,
+          1.4505870342254639
+        ],
+        [
+          0.7695520520210266,
+          0.6151695847511292,
+          0.17133598029613495,
+          -0.2369842827320099
+        ],
+        [
+          -0.3401881456375122,
+          0.16786140203475952,
+          0.9252538084983826,
+          17.378393173217773
+        ]
+      ],
+      "intrinsic": [
+        [
+          1002.5244827270508,
+          0.0,
+          288.0
+        ],
+        [
+          0.0,
+          1002.1112653108647,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1887,
+      "test_image_width": 1061,
+      "frame_number": 140,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 6,
+      "original_index": 20,
+      "image": "/root/vggt/my_test_multiview/toybus_385_45834_91577/06.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/toybus_385_45834_91577/06.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/toybus_385_45834_91577/masks/20.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/toybus_385_45834_91577/images/20.jpg",
+      "camera_match_mse_96": 0.012284980155527592,
+      "extrinsic": [
+        [
+          -0.5424071550369263,
+          -0.7442370653152466,
+          0.3897508382797241,
+          -0.13382165133953094
+        ],
+        [
+          0.7446287274360657,
+          -0.2110777646303177,
+          0.6332252621650696,
+          -1.3668112754821777
+        ],
+        [
+          -0.3890019655227661,
+          0.6336855292320251,
+          0.6686704158782959,
+          18.022619247436523
+        ]
+      ],
+      "intrinsic": [
+        [
+          1011.2124710083008,
+          0.0,
+          288.0
+        ],
+        [
+          0.0,
+          1010.7956726041874,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1887,
+      "test_image_width": 1061,
+      "frame_number": 175,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 7,
+      "original_index": 23,
+      "image": "/root/vggt/my_test_multiview/toybus_385_45834_91577/07.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/toybus_385_45834_91577/07.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/toybus_385_45834_91577/masks/23.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/toybus_385_45834_91577/images/23.jpg",
+      "camera_match_mse_96": 1.8144288560506538e-06,
+      "extrinsic": [
+        [
+          -0.9112886786460876,
+          -0.3597601354122162,
+          0.20031385123729706,
+          -0.8798609375953674
+        ],
+        [
+          0.3684242367744446,
+          -0.49512478709220886,
+          0.7868386507034302,
+          -1.2470927238464355
+        ],
+        [
+          -0.18389281630516052,
+          0.7908375859260559,
+          0.5837459564208984,
+          16.364999771118164
+        ]
+      ],
+      "intrinsic": [
+        [
+          986.204704284668,
+          0.0,
+          288.27144203335047
+        ],
+        [
+          0.0,
+          985.7982135038877,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1887,
+      "test_image_width": 1061,
+      "frame_number": 202,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    }
+  ]
+}

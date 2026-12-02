@@ -1,0 +1,412 @@
+{
+  "scene_id": "toybus_374_41914_83836",
+  "category": "toybus",
+  "mode": "geodiff_vggt_1real7target",
+  "dataset_source": "/root/datasets/co3d_legacy/co3d_completion_train/toybus_374_41914_83836",
+  "input_indices": [
+    0
+  ],
+  "target_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "views": [
+    {
+      "index": 0,
+      "original_index": 0,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/toybus_374_41914_83836/images/00.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/toybus_374_41914_83836/images/00.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/toybus_374_41914_83836/masks/00.png",
+      "extrinsic": [
+        [
+          0.038067176938056946,
+          0.7369226217269897,
+          -0.6749044060707092,
+          2.6437110900878906
+        ],
+        [
+          -0.8278383612632751,
+          -0.35501763224601746,
+          -0.43433406949043274,
+          -2.1975958347320557
+        ],
+        [
+          -0.559673547744751,
+          0.5752456784248352,
+          0.5965383052825928,
+          12.040541648864746
+        ]
+      ],
+      "intrinsic": [
+        [
+          576.2106475830078,
+          0.0,
+          303.99999998137355
+        ],
+        [
+          0.0,
+          576.2106475830078,
+          167.50000001862645
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 334,
+      "width": 609,
+      "frame_number": 1,
+      "co3d_path": "toybus/374_41914_83836/images/frame000001.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 1,
+      "original_index": 4,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/toybus_374_41914_83836/images/04.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/toybus_374_41914_83836/images/04.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/toybus_374_41914_83836/masks/04.png",
+      "extrinsic": [
+        [
+          -0.3276646137237549,
+          0.3206886947154999,
+          -0.8887039422988892,
+          1.5263620615005493
+        ],
+        [
+          -0.5764850378036499,
+          -0.8130972981452942,
+          -0.08085636049509048,
+          -2.5728116035461426
+        ],
+        [
+          -0.7485324740409851,
+          0.48583072423934937,
+          0.4512954652309418,
+          10.377842903137207
+        ]
+      ],
+      "intrinsic": [
+        [
+          581.6835823059082,
+          0.0,
+          303.99999998137355
+        ],
+        [
+          0.0,
+          581.6835823059082,
+          166.49999998137355
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 334,
+      "width": 609,
+      "frame_number": 26,
+      "co3d_path": "toybus/374_41914_83836/images/frame000026.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 2,
+      "original_index": 9,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/toybus_374_41914_83836/images/09.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/toybus_374_41914_83836/images/09.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/toybus_374_41914_83836/masks/09.png",
+      "extrinsic": [
+        [
+          -0.36431044340133667,
+          -0.3913159668445587,
+          -0.8450738191604614,
+          1.980904459953308
+        ],
+        [
+          -0.10326210409402847,
+          -0.884865403175354,
+          0.4542578458786011,
+          -0.9094101190567017
+        ],
+        [
+          -0.9255349040031433,
+          0.25275498628616333,
+          0.28195759654045105,
+          10.524887084960938
+        ]
+      ],
+      "intrinsic": [
+        [
+          587.8149924278259,
+          0.0,
+          304.5
+        ],
+        [
+          0.0,
+          587.8149924278259,
+          167.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 334,
+      "width": 609,
+      "frame_number": 59,
+      "co3d_path": "toybus/374_41914_83836/images/frame000059.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 3,
+      "original_index": 13,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/toybus_374_41914_83836/images/13.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/toybus_374_41914_83836/images/13.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/toybus_374_41914_83836/masks/13.png",
+      "extrinsic": [
+        [
+          -0.02173210307955742,
+          -0.7954579591751099,
+          -0.605618953704834,
+          1.4744998216629028
+        ],
+        [
+          0.27288198471069336,
+          -0.5874803066253662,
+          0.7618414163589478,
+          -0.7123500108718872
+        ],
+        [
+          -0.9618020057678223,
+          -0.1487060785293579,
+          0.22983333468437195,
+          11.087117195129395
+        ]
+      ],
+      "intrinsic": [
+        [
+          572.1182098388672,
+          0.0,
+          305.00000001862645
+        ],
+        [
+          0.0,
+          572.1182098388672,
+          167.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 334,
+      "width": 609,
+      "frame_number": 85,
+      "co3d_path": "toybus/374_41914_83836/images/frame000085.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 4,
+      "original_index": 18,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/toybus_374_41914_83836/images/18.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/toybus_374_41914_83836/images/18.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/toybus_374_41914_83836/masks/18.png",
+      "extrinsic": [
+        [
+          0.5687968730926514,
+          -0.8142182230949402,
+          -0.11627042293548584,
+          2.523430585861206
+        ],
+        [
+          0.5445268750190735,
+          0.26684653759002686,
+          0.7951624989509583,
+          -2.9060466289520264
+        ],
+        [
+          -0.616409420967102,
+          -0.5155982971191406,
+          0.5951451659202576,
+          13.55851936340332
+        ]
+      ],
+      "intrinsic": [
+        [
+          606.4370095729828,
+          0.0,
+          305.00000001862645
+        ],
+        [
+          0.0,
+          606.4370095729828,
+          167.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 334,
+      "width": 609,
+      "frame_number": 117,
+      "co3d_path": "toybus/374_41914_83836/images/frame000117.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 5,
+      "original_index": 22,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/toybus_374_41914_83836/images/22.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/toybus_374_41914_83836/images/22.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/toybus_374_41914_83836/masks/22.png",
+      "extrinsic": [
+        [
+          0.8700412511825562,
+          -0.48881977796554565,
+          0.06390209496021271,
+          2.0409305095672607
+        ],
+        [
+          0.38314783573150635,
+          0.7520642280578613,
+          0.5362808108329773,
+          -2.546562671661377
+        ],
+        [
+          -0.3102031648159027,
+          -0.44210246205329895,
+          0.8416171669960022,
+          14.190302848815918
+        ]
+      ],
+      "intrinsic": [
+        [
+          578.8602366447449,
+          0.0,
+          303.99999998137355
+        ],
+        [
+          0.0,
+          578.8602366447449,
+          167.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 334,
+      "width": 609,
+      "frame_number": 143,
+      "co3d_path": "toybus/374_41914_83836/images/frame000143.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 6,
+      "original_index": 27,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/toybus_374_41914_83836/images/27.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/toybus_374_41914_83836/images/27.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/toybus_374_41914_83836/masks/27.png",
+      "extrinsic": [
+        [
+          0.9998631477355957,
+          -0.016147397458553314,
+          0.0036031038034707308,
+          1.922088384628296
+        ],
+        [
+          0.015828391537070274,
+          0.9970040917396545,
+          0.07571176439523697,
+          -1.552085041999817
+        ],
+        [
+          -0.00481485715135932,
+          -0.07564437389373779,
+          0.9971232414245605,
+          14.453324317932129
+        ]
+      ],
+      "intrinsic": [
+        [
+          593.9514591693878,
+          0.0,
+          305.00000001862645
+        ],
+        [
+          0.0,
+          593.9514591693878,
+          167.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 334,
+      "width": 609,
+      "frame_number": 176,
+      "co3d_path": "toybus/374_41914_83836/images/frame000176.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 7,
+      "original_index": 31,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/toybus_374_41914_83836/images/31.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/toybus_374_41914_83836/images/31.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/toybus_374_41914_83836/masks/31.png",
+      "extrinsic": [
+        [
+          0.9958343505859375,
+          0.05278670787811279,
+          -0.07434693723917007,
+          1.4209264516830444
+        ],
+        [
+          -0.05252351611852646,
+          0.9986045956611633,
+          0.005492138210684061,
+          -0.5091058015823364
+        ],
+        [
+          0.07453309744596481,
+          -0.001564297592267394,
+          0.9972172975540161,
+          14.6954927444458
+        ]
+      ],
+      "intrinsic": [
+        [
+          592.6836013793945,
+          0.0,
+          305.00000001862645
+        ],
+        [
+          0.0,
+          592.6836013793945,
+          167.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 334,
+      "width": 609,
+      "frame_number": 202,
+      "co3d_path": "toybus/374_41914_83836/images/frame000202.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    }
+  ]
+}

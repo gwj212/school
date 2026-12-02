@@ -1,0 +1,549 @@
+{
+  "seed": 20261015,
+  "scene_count": 30,
+  "scenes": [
+    "apple_350_36665_68011",
+    "apple_604_94217_189440",
+    "ball_378_44141_87986",
+    "ball_387_46455_92650",
+    "bicycle_608_95757_192662",
+    "bicycle_62_4318_10726",
+    "bottle_601_93006_187080",
+    "bottle_618_100690_201667",
+    "car_336_34863_64261",
+    "car_340_35293_64566",
+    "chair_455_64092_126267",
+    "chair_581_86200_170718",
+    "chair_620_101264_203062",
+    "couch_503_72319_140597",
+    "couch_602_93414_185617",
+    "cup_20_722_1367",
+    "cup_624_103261_207348",
+    "laptop_372_41298_82267",
+    "laptop_373_41558_82973",
+    "plant_271_28973_57649",
+    "plant_374_42253_84495",
+    "plant_598_92218_184789",
+    "teddybear_34_1423_4310",
+    "teddybear_616_99443_199622",
+    "toaster_375_42448_85012",
+    "toaster_407_54986_106438",
+    "toybus_121_14153_28986",
+    "toybus_385_45834_91577",
+    "vase_392_47724_94792",
+    "vase_472_66775_131313"
+  ],
+  "category_counts": {
+    "apple": 2,
+    "ball": 2,
+    "bicycle": 2,
+    "bottle": 2,
+    "car": 2,
+    "chair": 3,
+    "couch": 2,
+    "cup": 2,
+    "laptop": 2,
+    "plant": 3,
+    "teddybear": 2,
+    "toaster": 2,
+    "toybus": 2,
+    "vase": 2
+  },
+  "excluded_previous_small5": [
+    "ball_113_13373_24790",
+    "car_599_92296_183295",
+    "chair_386_46082_92005",
+    "couch_349_36574_67726",
+    "toybus_517_74123_144462"
+  ],
+  "missing_camera_scenes_excluded": [
+    "couch_528_76494_147753",
+    "teddybear_387_46781_93111",
+    "teddybear_540_79023_153101",
+    "toaster_620_101302_203139"
+  ],
+  "selection": "2 scenes per each of 14 categories, plus one extra chair and plant; deterministic seeded shuffle; previous small5 excluded.",
+  "camera_mapping": "strictly increasing dynamic-programming match minimizing 96x96 RGB MSE against 24 saved completion frames",
+  "records": [
+    {
+      "scene": "apple_350_36665_68011",
+      "category": "apple",
+      "matched_reference_indices": [
+        0,
+        3,
+        7,
+        10,
+        13,
+        16,
+        20,
+        23
+      ],
+      "mean_match_mse_96": 0.001237446784216445,
+      "max_match_mse_96": 0.004703925922513008
+    },
+    {
+      "scene": "apple_604_94217_189440",
+      "category": "apple",
+      "matched_reference_indices": [
+        0,
+        3,
+        7,
+        10,
+        13,
+        16,
+        20,
+        23
+      ],
+      "mean_match_mse_96": 0.0163004279602319,
+      "max_match_mse_96": 0.03951628506183624
+    },
+    {
+      "scene": "ball_378_44141_87986",
+      "category": "ball",
+      "matched_reference_indices": [
+        0,
+        3,
+        7,
+        10,
+        13,
+        16,
+        20,
+        23
+      ],
+      "mean_match_mse_96": 0.012094378947139717,
+      "max_match_mse_96": 0.023067889735102654
+    },
+    {
+      "scene": "ball_387_46455_92650",
+      "category": "ball",
+      "matched_reference_indices": [
+        0,
+        3,
+        7,
+        10,
+        13,
+        16,
+        20,
+        23
+      ],
+      "mean_match_mse_96": 0.004409766870594467,
+      "max_match_mse_96": 0.00926260743290186
+    },
+    {
+      "scene": "bicycle_608_95757_192662",
+      "category": "bicycle",
+      "matched_reference_indices": [
+        0,
+        3,
+        7,
+        12,
+        13,
+        17,
+        20,
+        23
+      ],
+      "mean_match_mse_96": 0.01495528593659401,
+      "max_match_mse_96": 0.02931998483836651
+    },
+    {
+      "scene": "bicycle_62_4318_10726",
+      "category": "bicycle",
+      "matched_reference_indices": [
+        0,
+        3,
+        6,
+        10,
+        13,
+        16,
+        20,
+        23
+      ],
+      "mean_match_mse_96": 0.005298896902274919,
+      "max_match_mse_96": 0.011298757046461105
+    },
+    {
+      "scene": "bottle_601_93006_187080",
+      "category": "bottle",
+      "matched_reference_indices": [
+        0,
+        3,
+        6,
+        10,
+        13,
+        17,
+        20,
+        23
+      ],
+      "mean_match_mse_96": 0.008142047562813559,
+      "max_match_mse_96": 0.03333420306444168
+    },
+    {
+      "scene": "bottle_618_100690_201667",
+      "category": "bottle",
+      "matched_reference_indices": [
+        0,
+        1,
+        2,
+        3,
+        13,
+        15,
+        20,
+        23
+      ],
+      "mean_match_mse_96": 0.002750144388556919,
+      "max_match_mse_96": 0.01501198299229145
+    },
+    {
+      "scene": "car_336_34863_64261",
+      "category": "car",
+      "matched_reference_indices": [
+        0,
+        3,
+        7,
+        10,
+        13,
+        17,
+        20,
+        23
+      ],
+      "mean_match_mse_96": 0.018607091740705073,
+      "max_match_mse_96": 0.035423923283815384
+    },
+    {
+      "scene": "car_340_35293_64566",
+      "category": "car",
+      "matched_reference_indices": [
+        0,
+        3,
+        7,
+        10,
+        13,
+        17,
+        20,
+        23
+      ],
+      "mean_match_mse_96": 0.01654314327814177,
+      "max_match_mse_96": 0.03122863918542862
+    },
+    {
+      "scene": "chair_455_64092_126267",
+      "category": "chair",
+      "matched_reference_indices": [
+        0,
+        3,
+        5,
+        10,
+        13,
+        16,
+        20,
+        23
+      ],
+      "mean_match_mse_96": 0.01830679502934629,
+      "max_match_mse_96": 0.05501938238739967
+    },
+    {
+      "scene": "chair_581_86200_170718",
+      "category": "chair",
+      "matched_reference_indices": [
+        0,
+        3,
+        7,
+        10,
+        13,
+        17,
+        20,
+        23
+      ],
+      "mean_match_mse_96": 0.00450455435202457,
+      "max_match_mse_96": 0.011661328375339508
+    },
+    {
+      "scene": "chair_620_101264_203062",
+      "category": "chair",
+      "matched_reference_indices": [
+        0,
+        3,
+        6,
+        10,
+        13,
+        15,
+        20,
+        23
+      ],
+      "mean_match_mse_96": 3.8445295160727255e-05,
+      "max_match_mse_96": 0.00012327547301538289
+    },
+    {
+      "scene": "couch_503_72319_140597",
+      "category": "couch",
+      "matched_reference_indices": [
+        0,
+        3,
+        7,
+        10,
+        13,
+        16,
+        20,
+        23
+      ],
+      "mean_match_mse_96": 0.006876278650196355,
+      "max_match_mse_96": 0.022904979065060616
+    },
+    {
+      "scene": "couch_602_93414_185617",
+      "category": "couch",
+      "matched_reference_indices": [
+        0,
+        3,
+        7,
+        10,
+        13,
+        17,
+        20,
+        23
+      ],
+      "mean_match_mse_96": 0.014415135738090612,
+      "max_match_mse_96": 0.037466879934072495
+    },
+    {
+      "scene": "cup_20_722_1367",
+      "category": "cup",
+      "matched_reference_indices": [
+        0,
+        3,
+        6,
+        10,
+        13,
+        16,
+        20,
+        23
+      ],
+      "mean_match_mse_96": 0.007122676528524607,
+      "max_match_mse_96": 0.019139476120471954
+    },
+    {
+      "scene": "cup_624_103261_207348",
+      "category": "cup",
+      "matched_reference_indices": [
+        0,
+        3,
+        6,
+        10,
+        13,
+        16,
+        20,
+        23
+      ],
+      "mean_match_mse_96": 0.004085691189686713,
+      "max_match_mse_96": 0.009998238645493984
+    },
+    {
+      "scene": "laptop_372_41298_82267",
+      "category": "laptop",
+      "matched_reference_indices": [
+        0,
+        3,
+        7,
+        10,
+        13,
+        19,
+        20,
+        23
+      ],
+      "mean_match_mse_96": 0.021586465649306774,
+      "max_match_mse_96": 0.0453011654317379
+    },
+    {
+      "scene": "laptop_373_41558_82973",
+      "category": "laptop",
+      "matched_reference_indices": [
+        0,
+        4,
+        7,
+        10,
+        13,
+        17,
+        19,
+        23
+      ],
+      "mean_match_mse_96": 0.01432917604122963,
+      "max_match_mse_96": 0.03628465160727501
+    },
+    {
+      "scene": "plant_271_28973_57649",
+      "category": "plant",
+      "matched_reference_indices": [
+        0,
+        3,
+        7,
+        10,
+        13,
+        16,
+        20,
+        23
+      ],
+      "mean_match_mse_96": 0.006867303705860195,
+      "max_match_mse_96": 0.017137782648205757
+    },
+    {
+      "scene": "plant_374_42253_84495",
+      "category": "plant",
+      "matched_reference_indices": [
+        0,
+        3,
+        7,
+        10,
+        13,
+        17,
+        20,
+        23
+      ],
+      "mean_match_mse_96": 0.005807217535604536,
+      "max_match_mse_96": 0.014673729427158833
+    },
+    {
+      "scene": "plant_598_92218_184789",
+      "category": "plant",
+      "matched_reference_indices": [
+        0,
+        3,
+        7,
+        10,
+        13,
+        16,
+        20,
+        23
+      ],
+      "mean_match_mse_96": 0.007116638143116916,
+      "max_match_mse_96": 0.014151324518024921
+    },
+    {
+      "scene": "teddybear_34_1423_4310",
+      "category": "teddybear",
+      "matched_reference_indices": [
+        0,
+        3,
+        7,
+        10,
+        13,
+        16,
+        20,
+        23
+      ],
+      "mean_match_mse_96": 0.007436861962631269,
+      "max_match_mse_96": 0.0166013240814209
+    },
+    {
+      "scene": "teddybear_616_99443_199622",
+      "category": "teddybear",
+      "matched_reference_indices": [
+        0,
+        3,
+        7,
+        10,
+        13,
+        17,
+        20,
+        23
+      ],
+      "mean_match_mse_96": 0.003919152145144267,
+      "max_match_mse_96": 0.009262742474675179
+    },
+    {
+      "scene": "toaster_375_42448_85012",
+      "category": "toaster",
+      "matched_reference_indices": [
+        0,
+        3,
+        7,
+        10,
+        13,
+        16,
+        20,
+        23
+      ],
+      "mean_match_mse_96": 0.010988102161050506,
+      "max_match_mse_96": 0.02477680705487728
+    },
+    {
+      "scene": "toaster_407_54986_106438",
+      "category": "toaster",
+      "matched_reference_indices": [
+        0,
+        3,
+        7,
+        10,
+        13,
+        16,
+        20,
+        23
+      ],
+      "mean_match_mse_96": 0.01307122626809587,
+      "max_match_mse_96": 0.025635667145252228
+    },
+    {
+      "scene": "toybus_121_14153_28986",
+      "category": "toybus",
+      "matched_reference_indices": [
+        0,
+        3,
+        6,
+        10,
+        13,
+        16,
+        20,
+        23
+      ],
+      "mean_match_mse_96": 0.012423500900126783,
+      "max_match_mse_96": 0.026382355019450188
+    },
+    {
+      "scene": "toybus_385_45834_91577",
+      "category": "toybus",
+      "matched_reference_indices": [
+        0,
+        3,
+        7,
+        10,
+        13,
+        16,
+        20,
+        23
+      ],
+      "mean_match_mse_96": 0.008884328181139267,
+      "max_match_mse_96": 0.01846615970134735
+    },
+    {
+      "scene": "vase_392_47724_94792",
+      "category": "vase",
+      "matched_reference_indices": [
+        0,
+        3,
+        6,
+        10,
+        13,
+        16,
+        20,
+        23
+      ],
+      "mean_match_mse_96": 0.012724225013116097,
+      "max_match_mse_96": 0.028101930394768715
+    },
+    {
+      "scene": "vase_472_66775_131313",
+      "category": "vase",
+      "matched_reference_indices": [
+        0,
+        3,
+        7,
+        10,
+        13,
+        16,
+        20,
+        23
+      ],
+      "mean_match_mse_96": 0.005274995781661573,
+      "max_match_mse_96": 0.011050726287066936
+    }
+  ]
+}

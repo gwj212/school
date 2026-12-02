@@ -1,0 +1,412 @@
+{
+  "scene_id": "teddybear_42_2043_6320",
+  "category": "teddybear",
+  "mode": "geodiff_vggt_1real7target",
+  "dataset_source": "/root/datasets/co3d_legacy/co3d_completion_train/teddybear_42_2043_6320",
+  "input_indices": [
+    0
+  ],
+  "target_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "views": [
+    {
+      "index": 0,
+      "original_index": 0,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/teddybear_42_2043_6320/images/00.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/teddybear_42_2043_6320/images/00.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/teddybear_42_2043_6320/masks/00.png",
+      "extrinsic": [
+        [
+          -0.8334181904792786,
+          0.5242251753807068,
+          -0.17493441700935364,
+          0.9260573983192444
+        ],
+        [
+          -0.4863777756690979,
+          -0.8460633158683777,
+          -0.21820521354675293,
+          -5.448776721954346
+        ],
+        [
+          -0.2623942792415619,
+          -0.09677198529243469,
+          0.9600960612297058,
+          18.461322784423828
+        ]
+      ],
+      "intrinsic": [
+        [
+          951.8308252096176,
+          0.0,
+          287.08151382161304
+        ],
+        [
+          0.0,
+          952.1868016140829,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 1,
+      "co3d_path": "teddybear/42_2043_6320/images/frame000001.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 1,
+      "original_index": 4,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/teddybear_42_2043_6320/images/04.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/teddybear_42_2043_6320/images/04.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/teddybear_42_2043_6320/masks/04.png",
+      "extrinsic": [
+        [
+          -0.2556707262992859,
+          0.8870468139648438,
+          0.38442227244377136,
+          0.8086044788360596
+        ],
+        [
+          -0.9657809138298035,
+          -0.2522771656513214,
+          -0.06019490584731102,
+          -2.420576333999634
+        ],
+        [
+          0.043585263192653656,
+          -0.3866577744483948,
+          0.9211927652359009,
+          17.456758499145508
+        ]
+      ],
+      "intrinsic": [
+        [
+          948.2027888298035,
+          0.0,
+          287.08151382161304
+        ],
+        [
+          0.0,
+          948.5574083803915,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 26,
+      "co3d_path": "teddybear/42_2043_6320/images/frame000026.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 2,
+      "original_index": 9,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/teddybear_42_2043_6320/images/09.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/teddybear_42_2043_6320/images/09.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/teddybear_42_2043_6320/masks/09.png",
+      "extrinsic": [
+        [
+          0.6989362239837646,
+          0.4102643132209778,
+          0.585808277130127,
+          0.7677414417266846
+        ],
+        [
+          -0.7135158181190491,
+          0.34409570693969727,
+          0.6103222966194153,
+          -1.9406098127365112
+        ],
+        [
+          0.048819322139024734,
+          -0.8445598483085632,
+          0.5332310199737549,
+          16.99755096435547
+        ]
+      ],
+      "intrinsic": [
+        [
+          973.7993329763412,
+          0.0,
+          287.5
+        ],
+        [
+          0.0,
+          974.1635254105875,
+          512.4186426885578
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 59,
+      "co3d_path": "teddybear/42_2043_6320/images/frame000059.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 3,
+      "original_index": 13,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/teddybear_42_2043_6320/images/13.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/teddybear_42_2043_6320/images/13.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/teddybear_42_2043_6320/masks/13.png",
+      "extrinsic": [
+        [
+          0.9689844250679016,
+          -0.20109760761260986,
+          0.1436278373003006,
+          -0.5319100618362427
+        ],
+        [
+          -0.0696319118142128,
+          0.33547061681747437,
+          0.9394736886024475,
+          -1.4439057111740112
+        ],
+        [
+          -0.23710884153842926,
+          -0.9203364849090576,
+          0.3110629916191101,
+          16.319530487060547
+        ]
+      ],
+      "intrinsic": [
+        [
+          978.9559304714203,
+          0.0,
+          287.5
+        ],
+        [
+          0.0,
+          979.3220514280331,
+          511.58135731144216
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 85,
+      "co3d_path": "teddybear/42_2043_6320/images/frame000085.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 4,
+      "original_index": 18,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/teddybear_42_2043_6320/images/18.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/teddybear_42_2043_6320/images/18.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/teddybear_42_2043_6320/masks/18.png",
+      "extrinsic": [
+        [
+          0.3744799792766571,
+          -0.6947094798088074,
+          -0.6141200661659241,
+          1.1799577474594116
+        ],
+        [
+          0.5874898433685303,
+          -0.3346419334411621,
+          0.7367974519729614,
+          -1.745556116104126
+        ],
+        [
+          -0.7173705101013184,
+          -0.6367051601409912,
+          0.282818078994751,
+          17.406946182250977
+        ]
+      ],
+      "intrinsic": [
+        [
+          1004.7147899866104,
+          0.0,
+          287.5
+        ],
+        [
+          0.0,
+          1005.0905445314097,
+          512.4186426885578
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 117,
+      "co3d_path": "teddybear/42_2043_6320/images/frame000117.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 5,
+      "original_index": 22,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/teddybear_42_2043_6320/images/22.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/teddybear_42_2043_6320/images/22.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/teddybear_42_2043_6320/masks/22.png",
+      "extrinsic": [
+        [
+          -0.3971050977706909,
+          -0.4268419146537781,
+          -0.812473714351654,
+          0.6607710123062134
+        ],
+        [
+          0.46198830008506775,
+          -0.8578958511352539,
+          0.22490328550338745,
+          -1.9115937948226929
+        ],
+        [
+          -0.7930159568786621,
+          -0.28604310750961304,
+          0.5378708243370056,
+          16.955923080444336
+        ]
+      ],
+      "intrinsic": [
+        [
+          975.3118544816971,
+          0.0,
+          287.5
+        ],
+        [
+          0.0,
+          975.6766125857587,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 143,
+      "co3d_path": "teddybear/42_2043_6320/images/frame000143.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 6,
+      "original_index": 27,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/teddybear_42_2043_6320/images/27.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/teddybear_42_2043_6320/images/27.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/teddybear_42_2043_6320/masks/27.png",
+      "extrinsic": [
+        [
+          -0.8095299601554871,
+          0.5065639615058899,
+          -0.2967391610145569,
+          0.03133585304021835
+        ],
+        [
+          -0.4318147897720337,
+          -0.8562121987342834,
+          -0.28361350297927856,
+          -2.125732660293579
+        ],
+        [
+          -0.39774009585380554,
+          -0.10145728290081024,
+          0.9118712544441223,
+          17.57229995727539
+        ]
+      ],
+      "intrinsic": [
+        [
+          957.1237593889236,
+          0.0,
+          287.5
+        ],
+        [
+          0.0,
+          957.4817153044831,
+          512.4186426885578
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 176,
+      "co3d_path": "teddybear/42_2043_6320/images/frame000176.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 7,
+      "original_index": 31,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/teddybear_42_2043_6320/images/31.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/teddybear_42_2043_6320/images/31.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/teddybear_42_2043_6320/masks/31.png",
+      "extrinsic": [
+        [
+          -0.8574016690254211,
+          0.5070714950561523,
+          -0.0879821702837944,
+          0.4526416063308716
+        ],
+        [
+          -0.4960050582885742,
+          -0.8597744107246399,
+          -0.12151921540498734,
+          -1.6613882780075073
+        ],
+        [
+          -0.13726374506950378,
+          -0.060551177710294724,
+          0.9886820316314697,
+          16.820981979370117
+        ]
+      ],
+      "intrinsic": [
+        [
+          953.863126039505,
+          0.0,
+          287.91848617838696
+        ],
+        [
+          0.0,
+          954.2198625067074,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 202,
+      "co3d_path": "teddybear/42_2043_6320/images/frame000202.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    }
+  ]
+}

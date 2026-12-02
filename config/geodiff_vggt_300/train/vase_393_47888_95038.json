@@ -1,0 +1,412 @@
+{
+  "scene_id": "vase_393_47888_95038",
+  "category": "vase",
+  "mode": "geodiff_vggt_1real7target",
+  "dataset_source": "/root/datasets/co3d_legacy/co3d_completion_train/vase_393_47888_95038",
+  "input_indices": [
+    0
+  ],
+  "target_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "views": [
+    {
+      "index": 0,
+      "original_index": 0,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/vase_393_47888_95038/images/00.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/vase_393_47888_95038/images/00.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/vase_393_47888_95038/masks/00.png",
+      "extrinsic": [
+        [
+          -0.2277323305606842,
+          -0.1362905651330948,
+          0.964138388633728,
+          -0.09929404407739639
+        ],
+        [
+          0.5190035700798035,
+          0.8207905888557434,
+          0.23861709237098694,
+          1.3385406732559204
+        ],
+        [
+          -0.8238769769668579,
+          0.554732084274292,
+          -0.116185262799263,
+          8.301045417785645
+        ]
+      ],
+      "intrinsic": [
+        [
+          1025.3750413656235,
+          0.0,
+          287.09449928137474
+        ],
+        [
+          0.0,
+          1025.8922152995308,
+          511.59429475679264
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 1,
+      "co3d_path": "vase/393_47888_95038/images/frame000001.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 1,
+      "original_index": 4,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/vase_393_47888_95038/images/04.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/vase_393_47888_95038/images/04.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/vase_393_47888_95038/masks/04.png",
+      "extrinsic": [
+        [
+          -0.6858529448509216,
+          -0.0711565837264061,
+          0.7242530584335327,
+          0.3404124975204468
+        ],
+        [
+          0.3351598083972931,
+          0.852496325969696,
+          0.4011458158493042,
+          2.185499668121338
+        ],
+        [
+          -0.6459671854972839,
+          0.5178675651550293,
+          -0.5608382821083069,
+          8.77252197265625
+        ]
+      ],
+      "intrinsic": [
+        [
+          1030.0884932279587,
+          0.0,
+          287.5
+        ],
+        [
+          0.0,
+          1030.608044510976,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 26,
+      "co3d_path": "vase/393_47888_95038/images/frame000026.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 2,
+      "original_index": 9,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/vase_393_47888_95038/images/09.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/vase_393_47888_95038/images/09.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/vase_393_47888_95038/masks/09.png",
+      "extrinsic": [
+        [
+          -0.904960036277771,
+          0.1756007969379425,
+          -0.38757145404815674,
+          0.46604037284851074
+        ],
+        [
+          0.0002262775378767401,
+          0.9110671877861023,
+          0.4122578203678131,
+          2.694699764251709
+        ],
+        [
+          0.4254964590072632,
+          0.37298914790153503,
+          -0.824519157409668,
+          7.25668478012085
+        ]
+      ],
+      "intrinsic": [
+        [
+          1040.1241481304169,
+          0.0,
+          287.5
+        ],
+        [
+          0.0,
+          1040.6487611507653,
+          511.59429475679264
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 59,
+      "co3d_path": "vase/393_47888_95038/images/frame000059.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 3,
+      "original_index": 13,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/vase_393_47888_95038/images/13.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/vase_393_47888_95038/images/13.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/vase_393_47888_95038/masks/13.png",
+      "extrinsic": [
+        [
+          -0.6044250726699829,
+          0.2273431271314621,
+          -0.7635348439216614,
+          0.2973499298095703
+        ],
+        [
+          -0.0240486990660429,
+          0.9527739882469177,
+          0.30272653698921204,
+          3.6770122051239014
+        ],
+        [
+          0.7962989211082458,
+          0.201337531208992,
+          -0.5704131722450256,
+          7.142036437988281
+        ]
+      ],
+      "intrinsic": [
+        [
+          1038.6265009641647,
+          0.0,
+          287.90550071862526
+        ],
+        [
+          0.0,
+          1039.150358608143,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 85,
+      "co3d_path": "vase/393_47888_95038/images/frame000085.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 4,
+      "original_index": 18,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/vase_393_47888_95038/images/18.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/vase_393_47888_95038/images/18.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/vase_393_47888_95038/masks/18.png",
+      "extrinsic": [
+        [
+          0.33402538299560547,
+          0.10572639852762222,
+          -0.9366157054901123,
+          1.5915054082870483
+        ],
+        [
+          -0.09304454177618027,
+          0.992534339427948,
+          0.07885608077049255,
+          3.1336355209350586
+        ],
+        [
+          0.9379604458808899,
+          0.06080704182386398,
+          0.3413689434528351,
+          7.279901027679443
+        ]
+      ],
+      "intrinsic": [
+        [
+          1040.0750696659088,
+          0.0,
+          287.09449928137474
+        ],
+        [
+          0.0,
+          1040.5996579322875,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 117,
+      "co3d_path": "vase/393_47888_95038/images/frame000117.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 5,
+      "original_index": 22,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/vase_393_47888_95038/images/22.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/vase_393_47888_95038/images/22.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/vase_393_47888_95038/masks/22.png",
+      "extrinsic": [
+        [
+          0.8950803875923157,
+          0.015452107414603233,
+          -0.44563695788383484,
+          0.020030129700899124
+        ],
+        [
+          -0.04378741979598999,
+          0.9976149797439575,
+          -0.05335735157132149,
+          2.6323397159576416
+        ],
+        [
+          0.4437496066093445,
+          0.06727240979671478,
+          0.8936222195625305,
+          7.127804279327393
+        ]
+      ],
+      "intrinsic": [
+        [
+          1037.083613872528,
+          0.0,
+          287.90550071862526
+        ],
+        [
+          0.0,
+          1037.6066933222316,
+          511.59429475679264
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 143,
+      "co3d_path": "vase/393_47888_95038/images/frame000143.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 6,
+      "original_index": 27,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/vase_393_47888_95038/images/27.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/vase_393_47888_95038/images/27.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/vase_393_47888_95038/masks/27.png",
+      "extrinsic": [
+        [
+          0.9998509883880615,
+          -0.015142404474318027,
+          -0.008291526697576046,
+          0.5527054667472839
+        ],
+        [
+          0.015091074630618095,
+          0.999866783618927,
+          -0.006218590773642063,
+          2.120677947998047
+        ],
+        [
+          0.008384586311876774,
+          0.006092535797506571,
+          0.9999462962150574,
+          8.612519264221191
+        ]
+      ],
+      "intrinsic": [
+        [
+          1032.9085171222687,
+          0.0,
+          287.90550071862526
+        ],
+        [
+          0.0,
+          1033.4294907559306,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 176,
+      "co3d_path": "vase/393_47888_95038/images/frame000176.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 7,
+      "original_index": 31,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/vase_393_47888_95038/images/31.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/vase_393_47888_95038/images/31.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/vase_393_47888_95038/masks/31.png",
+      "extrinsic": [
+        [
+          0.9986503720283508,
+          0.04504029080271721,
+          0.025860296562314034,
+          0.3554314076900482
+        ],
+        [
+          -0.045457590371370316,
+          0.9988415837287903,
+          0.01578194461762905,
+          2.2904274463653564
+        ],
+        [
+          -0.025119515135884285,
+          -0.01693619228899479,
+          0.9995409846305847,
+          8.640076637268066
+        ]
+      ],
+      "intrinsic": [
+        [
+          1031.1653405427933,
+          0.0,
+          287.5
+        ],
+        [
+          0.0,
+          1031.6854349610924,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 202,
+      "co3d_path": "vase/393_47888_95038/images/frame000202.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    }
+  ]
+}

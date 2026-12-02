@@ -1,0 +1,412 @@
+{
+  "scene_id": "cup_592_89365_179742",
+  "category": "cup",
+  "mode": "geodiff_vggt_1real7target",
+  "dataset_source": "/root/datasets/co3d_legacy/co3d_completion_train/cup_592_89365_179742",
+  "input_indices": [
+    0
+  ],
+  "target_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "views": [
+    {
+      "index": 0,
+      "original_index": 0,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/cup_592_89365_179742/images/00.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/cup_592_89365_179742/images/00.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/cup_592_89365_179742/masks/00.png",
+      "extrinsic": [
+        [
+          0.9999989867210388,
+          -0.0008550171623937786,
+          -0.0011210101656615734,
+          -0.0053446972742676735
+        ],
+        [
+          0.000855348480399698,
+          0.9999995827674866,
+          0.0002951462520286441,
+          -3.348956823348999
+        ],
+        [
+          0.0011207574279978871,
+          -0.00029610481578856707,
+          0.9999993443489075,
+          13.885774612426758
+        ]
+      ],
+      "intrinsic": [
+        [
+          557.1757228374481,
+          0.0,
+          166.5
+        ],
+        [
+          0.0,
+          557.1757228374481,
+          303.5000000121072
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 606,
+      "width": 333,
+      "frame_number": 1,
+      "co3d_path": "cup/592_89365_179742/images/frame000001.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 1,
+      "original_index": 4,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/cup_592_89365_179742/images/04.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/cup_592_89365_179742/images/04.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/cup_592_89365_179742/masks/04.png",
+      "extrinsic": [
+        [
+          0.9461935758590698,
+          -0.2633538842201233,
+          0.18804898858070374,
+          -0.25323110818862915
+        ],
+        [
+          0.25607532262802124,
+          0.964637279510498,
+          0.06245262175798416,
+          -2.5998003482818604
+        ],
+        [
+          -0.1978462040424347,
+          -0.010937566868960857,
+          0.9801720380783081,
+          11.623183250427246
+        ]
+      ],
+      "intrinsic": [
+        [
+          516.4780772924423,
+          0.0,
+          166.5
+        ],
+        [
+          0.0,
+          516.4780772924423,
+          302.4999999878928
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 606,
+      "width": 333,
+      "frame_number": 25,
+      "co3d_path": "cup/592_89365_179742/images/frame000025.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 2,
+      "original_index": 9,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/cup_592_89365_179742/images/09.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/cup_592_89365_179742/images/09.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/cup_592_89365_179742/masks/09.png",
+      "extrinsic": [
+        [
+          -0.18498638272285461,
+          -0.7905927300453186,
+          0.5837320685386658,
+          0.24173504114151
+        ],
+        [
+          0.875575840473175,
+          0.13713645935058594,
+          0.46320685744285583,
+          -2.3691599369049072
+        ],
+        [
+          -0.44625893235206604,
+          0.5967886447906494,
+          0.66685551404953,
+          11.19971752166748
+        ]
+      ],
+      "intrinsic": [
+        [
+          585.8575365543365,
+          0.0,
+          167.0000000121072
+        ],
+        [
+          0.0,
+          585.8575365543365,
+          302.4999999878928
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 606,
+      "width": 333,
+      "frame_number": 57,
+      "co3d_path": "cup/592_89365_179742/images/frame000063.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 3,
+      "original_index": 13,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/cup_592_89365_179742/images/13.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/cup_592_89365_179742/images/13.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/cup_592_89365_179742/masks/13.png",
+      "extrinsic": [
+        [
+          -0.9625700116157532,
+          -0.20763781666755676,
+          0.17419975996017456,
+          -0.6042882204055786
+        ],
+        [
+          0.24507181346416473,
+          -0.39229097962379456,
+          0.8865932822227478,
+          -2.400161027908325
+        ],
+        [
+          -0.11575330048799515,
+          0.8960995078086853,
+          0.4284936785697937,
+          11.780091285705566
+        ]
+      ],
+      "intrinsic": [
+        [
+          573.4937235116959,
+          0.0,
+          166.5
+        ],
+        [
+          0.0,
+          573.4937235116959,
+          303.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 606,
+      "width": 333,
+      "frame_number": 81,
+      "co3d_path": "cup/592_89365_179742/images/frame000087.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 4,
+      "original_index": 18,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/cup_592_89365_179742/images/18.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/cup_592_89365_179742/images/18.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/cup_592_89365_179742/masks/18.png",
+      "extrinsic": [
+        [
+          -0.5786519050598145,
+          0.6790034174919128,
+          -0.4517923891544342,
+          -0.12462110072374344
+        ],
+        [
+          -0.6203790307044983,
+          -0.006856093183159828,
+          0.7842721939086914,
+          -3.1886250972747803
+        ],
+        [
+          0.5294259190559387,
+          0.7341031432151794,
+          0.4252067506313324,
+          14.629371643066406
+        ]
+      ],
+      "intrinsic": [
+        [
+          597.066056728363,
+          0.0,
+          167.0000000121072
+        ],
+        [
+          0.0,
+          597.066056728363,
+          303.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 606,
+      "width": 333,
+      "frame_number": 113,
+      "co3d_path": "cup/592_89365_179742/images/frame000119.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 5,
+      "original_index": 22,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/cup_592_89365_179742/images/22.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/cup_592_89365_179742/images/22.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/cup_592_89365_179742/masks/22.png",
+      "extrinsic": [
+        [
+          0.4125227630138397,
+          0.7409220337867737,
+          -0.5299617648124695,
+          -0.19480490684509277
+        ],
+        [
+          -0.7239574790000916,
+          0.6197659373283386,
+          0.3029450476169586,
+          -2.0005125999450684
+        ],
+        [
+          0.5529109239578247,
+          0.258698046207428,
+          0.7920636534690857,
+          11.070209503173828
+        ]
+      ],
+      "intrinsic": [
+        [
+          556.1723492145538,
+          0.0,
+          166.5
+        ],
+        [
+          0.0,
+          556.1723492145538,
+          303.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 606,
+      "width": 333,
+      "frame_number": 137,
+      "co3d_path": "cup/592_89365_179742/images/frame000144.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 6,
+      "original_index": 27,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/cup_592_89365_179742/images/27.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/cup_592_89365_179742/images/27.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/cup_592_89365_179742/masks/27.png",
+      "extrinsic": [
+        [
+          0.9954582452774048,
+          -0.058399226516485214,
+          0.07518257200717926,
+          0.6030798554420471
+        ],
+        [
+          0.051257967948913574,
+          0.9942854642868042,
+          0.09364316612482071,
+          -3.0887720584869385
+        ],
+        [
+          -0.08022163063287735,
+          -0.08936415612697601,
+          0.992763102054596,
+          13.897195816040039
+        ]
+      ],
+      "intrinsic": [
+        [
+          583.6089570522308,
+          0.0,
+          165.9999999878928
+        ],
+        [
+          0.0,
+          583.6089570522308,
+          303.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 606,
+      "width": 333,
+      "frame_number": 169,
+      "co3d_path": "cup/592_89365_179742/images/frame000176.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 7,
+      "original_index": 31,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/cup_592_89365_179742/images/31.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/cup_592_89365_179742/images/31.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/cup_592_89365_179742/masks/31.png",
+      "extrinsic": [
+        [
+          0.877086877822876,
+          -0.40565693378448486,
+          0.25721803307533264,
+          -0.19819146394729614
+        ],
+        [
+          0.37649795413017273,
+          0.9131394028663635,
+          0.1562872678041458,
+          -3.097803831100464
+        ],
+        [
+          -0.2982749342918396,
+          -0.040235430002212524,
+          0.953631579875946,
+          14.476454734802246
+        ]
+      ],
+      "intrinsic": [
+        [
+          565.1493594646454,
+          0.0,
+          166.5
+        ],
+        [
+          0.0,
+          565.1493594646454,
+          303.5000000121072
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 606,
+      "width": 333,
+      "frame_number": 194,
+      "co3d_path": "cup/592_89365_179742/images/frame000202.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    }
+  ]
+}

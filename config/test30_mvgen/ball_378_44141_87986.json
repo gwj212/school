@@ -1,0 +1,438 @@
+{
+  "scene_id": "ball_378_44141_87986",
+  "category": "ball",
+  "mode": "my_test_multiview_8_mvgen_1real7gen",
+  "dataset_source": "/root/vggt/my_test_multiview/ball_378_44141_87986",
+  "camera_source": "/root/datasets/co3d_legacy/co3d_completion_test/ball_378_44141_87986",
+  "camera_mapping_note": "my_test_multiview stores RGB only; cameras are recovered by minimum-MSE monotonic matching to the 24-frame completion-test copy of the same CO3D sequence.",
+  "input_indices": [
+    0
+  ],
+  "target_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "views": [
+    {
+      "index": 0,
+      "original_index": 0,
+      "image": "/root/vggt/my_test_multiview/ball_378_44141_87986/00.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/ball_378_44141_87986/00.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/ball_378_44141_87986/masks/00.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/ball_378_44141_87986/images/00.jpg",
+      "camera_match_mse_96": 1.7115258970079594e-06,
+      "extrinsic": [
+        [
+          0.7699261903762817,
+          0.62129807472229,
+          -0.1456102728843689,
+          0.13383425772190094
+        ],
+        [
+          -0.634790301322937,
+          0.722363293170929,
+          -0.27428555488586426,
+          1.0426373481750488
+        ],
+        [
+          -0.06522957980632782,
+          0.3036116361618042,
+          0.9505603909492493,
+          10.180452346801758
+        ]
+      ],
+      "intrinsic": [
+        [
+          829.7557525634766,
+          0.0,
+          288.4114285670221
+        ],
+        [
+          0.0,
+          829.385491183484,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1245,
+      "test_image_width": 700,
+      "frame_number": 1,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 1,
+      "original_index": 3,
+      "image": "/root/vggt/my_test_multiview/ball_378_44141_87986/01.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/ball_378_44141_87986/01.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/ball_378_44141_87986/masks/03.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/ball_378_44141_87986/images/03.jpg",
+      "camera_match_mse_96": 0.022723568603396416,
+      "extrinsic": [
+        [
+          0.9397507905960083,
+          0.34185269474983215,
+          -0.002273519756272435,
+          0.12811511754989624
+        ],
+        [
+          -0.32751190662384033,
+          0.8983817100524902,
+          -0.292653888463974,
+          1.5820714235305786
+        ],
+        [
+          -0.09800203889608383,
+          0.2757663428783417,
+          0.9562157392501831,
+          10.955473899841309
+        ]
+      ],
+      "intrinsic": [
+        [
+          797.34375,
+          0.0,
+          288.0
+        ],
+        [
+          0.0,
+          796.9879518072289,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1245,
+      "test_image_width": 700,
+      "frame_number": 27,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 2,
+      "original_index": 7,
+      "image": "/root/vggt/my_test_multiview/ball_378_44141_87986/02.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/ball_378_44141_87986/02.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/ball_378_44141_87986/masks/07.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/ball_378_44141_87986/images/07.jpg",
+      "camera_match_mse_96": 0.023067889735102654,
+      "extrinsic": [
+        [
+          0.6397321224212646,
+          -0.6895052790641785,
+          0.3395957052707672,
+          0.0377005971968174
+        ],
+        [
+          0.7527462244033813,
+          0.6513362526893616,
+          -0.09557297825813293,
+          1.3432419300079346
+        ],
+        [
+          -0.15529291331768036,
+          0.3167704939842224,
+          0.9357032179832458,
+          12.729948043823242
+        ]
+      ],
+      "intrinsic": [
+        [
+          854.1808319091797,
+          0.0,
+          288.4114285670221
+        ],
+        [
+          0.0,
+          853.7996713416165,
+          512.4112449755152
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1245,
+      "test_image_width": 700,
+      "frame_number": 61,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 3,
+      "original_index": 10,
+      "image": "/root/vggt/my_test_multiview/ball_378_44141_87986/03.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/ball_378_44141_87986/03.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/ball_378_44141_87986/masks/10.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/ball_378_44141_87986/images/10.jpg",
+      "camera_match_mse_96": 0.006997967138886452,
+      "extrinsic": [
+        [
+          -0.10075473040342331,
+          -0.9366161823272705,
+          0.33555710315704346,
+          -2.789213180541992
+        ],
+        [
+          0.9947012662887573,
+          -0.08790097385644913,
+          0.05331842601299286,
+          -0.6927347183227539
+        ],
+        [
+          -0.020443104207515717,
+          0.33915114402770996,
+          0.9405097365379333,
+          9.208877563476562
+        ]
+      ],
+      "intrinsic": [
+        [
+          820.3130035400391,
+          0.0,
+          288.0
+        ],
+        [
+          0.0,
+          819.9469557919177,
+          512.4112449755152
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1245,
+      "test_image_width": 700,
+      "frame_number": 87,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 4,
+      "original_index": 13,
+      "image": "/root/vggt/my_test_multiview/ball_378_44141_87986/04.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/ball_378_44141_87986/04.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/ball_378_44141_87986/masks/13.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/ball_378_44141_87986/images/13.jpg",
+      "camera_match_mse_96": 0.011453056707978249,
+      "extrinsic": [
+        [
+          -0.26008152961730957,
+          -0.9261698126792908,
+          0.2730697691440582,
+          -1.7425501346588135
+        ],
+        [
+          0.9647994041442871,
+          -0.23784375190734863,
+          0.112216055393219,
+          -0.5175800323486328
+        ],
+        [
+          -0.038983188569545746,
+          0.29264286160469055,
+          0.9554268717765808,
+          11.371964454650879
+        ]
+      ],
+      "intrinsic": [
+        [
+          1046.0675582885742,
+          0.0,
+          287.5885714329779
+        ],
+        [
+          0.0,
+          1045.6007722295433,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1245,
+      "test_image_width": 700,
+      "frame_number": 114,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 5,
+      "original_index": 16,
+      "image": "/root/vggt/my_test_multiview/ball_378_44141_87986/05.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/ball_378_44141_87986/05.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/ball_378_44141_87986/masks/16.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/ball_378_44141_87986/images/16.jpg",
+      "camera_match_mse_96": 0.01861283741891384,
+      "extrinsic": [
+        [
+          -0.9920669198036194,
+          -0.1248229369521141,
+          -0.014914698898792267,
+          -0.6959540247917175
+        ],
+        [
+          0.10599175840616226,
+          -0.8943365216255188,
+          0.43465834856033325,
+          1.3257807493209839
+        ],
+        [
+          -0.06759409606456757,
+          0.4296293556690216,
+          0.9004719257354736,
+          9.49178695678711
+        ]
+      ],
+      "intrinsic": [
+        [
+          832.184211730957,
+          0.0,
+          288.0
+        ],
+        [
+          0.0,
+          831.8128667011797,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1245,
+      "test_image_width": 700,
+      "frame_number": 140,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 6,
+      "original_index": 20,
+      "image": "/root/vggt/my_test_multiview/ball_378_44141_87986/06.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/ball_378_44141_87986/06.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/ball_378_44141_87986/masks/20.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/ball_378_44141_87986/images/20.jpg",
+      "camera_match_mse_96": 0.01389625109732151,
+      "extrinsic": [
+        [
+          -0.332389235496521,
+          0.8248987197875977,
+          -0.45723026990890503,
+          -2.2820987701416016
+        ],
+        [
+          -0.9397937655448914,
+          -0.33050045371055603,
+          0.086931973695755,
+          0.8779284358024597
+        ],
+        [
+          -0.07940473407506943,
+          0.4585973918437958,
+          0.8850894570350647,
+          9.611064910888672
+        ]
+      ],
+      "intrinsic": [
+        [
+          809.9660797119141,
+          0.0,
+          288.0
+        ],
+        [
+          0.0,
+          809.6046490650101,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1245,
+      "test_image_width": 700,
+      "frame_number": 174,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 7,
+      "original_index": 23,
+      "image": "/root/vggt/my_test_multiview/ball_378_44141_87986/07.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/ball_378_44141_87986/07.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/ball_378_44141_87986/masks/23.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/ball_378_44141_87986/images/23.jpg",
+      "camera_match_mse_96": 1.7493496216047788e-06,
+      "extrinsic": [
+        [
+          0.04285731166601181,
+          0.8679080605506897,
+          -0.494872510433197,
+          -1.5069050788879395
+        ],
+        [
+          -0.9989563226699829,
+          0.029394688084721565,
+          -0.034959904849529266,
+          0.6134622097015381
+        ],
+        [
+          -0.015795359387993813,
+          0.49585431814193726,
+          0.8682620525360107,
+          11.279300689697266
+        ]
+      ],
+      "intrinsic": [
+        [
+          822.8101272583008,
+          0.0,
+          288.0
+        ],
+        [
+          0.0,
+          822.442965220256,
+          512.4112449755152
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 576,
+      "test_image_height": 1245,
+      "test_image_width": 700,
+      "frame_number": 201,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    }
+  ]
+}

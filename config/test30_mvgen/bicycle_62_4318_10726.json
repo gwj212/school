@@ -1,0 +1,438 @@
+{
+  "scene_id": "bicycle_62_4318_10726",
+  "category": "bicycle",
+  "mode": "my_test_multiview_8_mvgen_1real7gen",
+  "dataset_source": "/root/vggt/my_test_multiview/bicycle_62_4318_10726",
+  "camera_source": "/root/datasets/co3d_legacy/co3d_completion_test/bicycle_62_4318_10726",
+  "camera_mapping_note": "my_test_multiview stores RGB only; cameras are recovered by minimum-MSE monotonic matching to the 24-frame completion-test copy of the same CO3D sequence.",
+  "input_indices": [
+    0
+  ],
+  "target_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "views": [
+    {
+      "index": 0,
+      "original_index": 0,
+      "image": "/root/vggt/my_test_multiview/bicycle_62_4318_10726/00.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/bicycle_62_4318_10726/00.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/bicycle_62_4318_10726/masks/00.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/bicycle_62_4318_10726/images/00.jpg",
+      "camera_match_mse_96": 2.0302468328736722e-06,
+      "extrinsic": [
+        [
+          0.350920706987381,
+          0.5573204755783081,
+          -0.7524948716163635,
+          -0.8597126603126526
+        ],
+        [
+          -0.4944983422756195,
+          0.7927055358886719,
+          0.35649585723876953,
+          0.10741499066352844
+        ],
+        [
+          0.7951893210411072,
+          0.24700570106506348,
+          0.5537708401679993,
+          10.713854789733887
+        ]
+      ],
+      "intrinsic": [
+        [
+          1018.0545489161968,
+          0.0,
+          512.2716180411827
+        ],
+        [
+          0.0,
+          1018.3546829223633,
+          287.72830188274384
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 576,
+      "width": 1024,
+      "test_image_height": 1060,
+      "test_image_width": 1885,
+      "frame_number": 1,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 1,
+      "original_index": 3,
+      "image": "/root/vggt/my_test_multiview/bicycle_62_4318_10726/01.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/bicycle_62_4318_10726/01.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/bicycle_62_4318_10726/masks/03.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/bicycle_62_4318_10726/images/03.jpg",
+      "camera_match_mse_96": 0.004561928566545248,
+      "extrinsic": [
+        [
+          0.799372136592865,
+          0.3466780483722687,
+          -0.4907326400279999,
+          -0.9977589845657349
+        ],
+        [
+          -0.3457564115524292,
+          0.9333826899528503,
+          0.09617305546998978,
+          -0.3212699294090271
+        ],
+        [
+          0.4913824498653412,
+          0.09279589354991913,
+          0.8659862875938416,
+          11.487024307250977
+        ]
+      ],
+      "intrinsic": [
+        [
+          1021.960204430537,
+          0.0,
+          512.2716180411827
+        ],
+        [
+          0.0,
+          1022.2614898681641,
+          288.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 576,
+      "width": 1024,
+      "test_image_height": 1060,
+      "test_image_width": 1885,
+      "frame_number": 27,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 2,
+      "original_index": 6,
+      "image": "/root/vggt/my_test_multiview/bicycle_62_4318_10726/02.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/bicycle_62_4318_10726/02.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/bicycle_62_4318_10726/masks/06.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/bicycle_62_4318_10726/images/06.jpg",
+      "camera_match_mse_96": 0.005540245212614536,
+      "extrinsic": [
+        [
+          0.9934801459312439,
+          -0.09511081874370575,
+          0.06285811960697174,
+          -0.6586098074913025
+        ],
+        [
+          0.09525254368782043,
+          0.995452880859375,
+          0.0007449209806509316,
+          -0.08664001524448395
+        ],
+        [
+          -0.0626431405544281,
+          0.005247331224381924,
+          0.998022198677063,
+          12.570619583129883
+        ]
+      ],
+      "intrinsic": [
+        [
+          1024.8175239866544,
+          0.0,
+          511.99999999999994
+        ],
+        [
+          0.0,
+          1025.1196517944336,
+          288.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 576,
+      "width": 1024,
+      "test_image_height": 1060,
+      "test_image_width": 1885,
+      "frame_number": 53,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 3,
+      "original_index": 10,
+      "image": "/root/vggt/my_test_multiview/bicycle_62_4318_10726/03.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/bicycle_62_4318_10726/03.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/bicycle_62_4318_10726/masks/10.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/bicycle_62_4318_10726/images/10.jpg",
+      "camera_match_mse_96": 0.0022831985261291265,
+      "extrinsic": [
+        [
+          0.16725976765155792,
+          -0.6758547425270081,
+          0.7178053855895996,
+          -0.6308448910713196
+        ],
+        [
+          0.6494368314743042,
+          0.6233147978782654,
+          0.43555760383605957,
+          -0.06894049048423767
+        ],
+        [
+          -0.7417923808097839,
+          0.3933179974555969,
+          0.5431804656982422,
+          12.192543029785156
+        ]
+      ],
+      "intrinsic": [
+        [
+          1027.9442724738892,
+          0.0,
+          511.72838195881724
+        ],
+        [
+          0.0,
+          1028.2473220825195,
+          288.27169811725616
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 576,
+      "width": 1024,
+      "test_image_height": 1060,
+      "test_image_width": 1885,
+      "frame_number": 88,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 4,
+      "original_index": 13,
+      "image": "/root/vggt/my_test_multiview/bicycle_62_4318_10726/04.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/bicycle_62_4318_10726/04.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/bicycle_62_4318_10726/masks/13.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/bicycle_62_4318_10726/images/13.jpg",
+      "camera_match_mse_96": 0.007846218533813953,
+      "extrinsic": [
+        [
+          -0.5770530700683594,
+          -0.4749830365180969,
+          0.6643800735473633,
+          -1.3701766729354858
+        ],
+        [
+          0.5307213664054871,
+          0.40022769570350647,
+          0.7470961213111877,
+          -0.399981826543808
+        ],
+        [
+          -0.6207612752914429,
+          0.783714771270752,
+          0.021131034940481186,
+          11.8085355758667
+        ]
+      ],
+      "intrinsic": [
+        [
+          1023.6493350567804,
+          0.0,
+          511.72838195881724
+        ],
+        [
+          0.0,
+          1023.9511184692383,
+          288.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 576,
+      "width": 1024,
+      "test_image_height": 1060,
+      "test_image_width": 1885,
+      "frame_number": 114,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 5,
+      "original_index": 16,
+      "image": "/root/vggt/my_test_multiview/bicycle_62_4318_10726/05.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/bicycle_62_4318_10726/05.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/bicycle_62_4318_10726/masks/16.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/bicycle_62_4318_10726/images/16.jpg",
+      "camera_match_mse_96": 0.011298757046461105,
+      "extrinsic": [
+        [
+          -0.9965652227401733,
+          0.055834442377090454,
+          0.06115739047527313,
+          -0.3999249041080475
+        ],
+        [
+          0.06870196014642715,
+          0.14510631561279297,
+          0.9870279431343079,
+          -0.6252939701080322
+        ],
+        [
+          0.0462358295917511,
+          0.98783940076828,
+          -0.14844384789466858,
+          9.101677894592285
+        ]
+      ],
+      "intrinsic": [
+        [
+          1015.3923164995026,
+          0.0,
+          512.2716180411827
+        ],
+        [
+          0.0,
+          1015.6916656494141,
+          288.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 576,
+      "width": 1024,
+      "test_image_height": 1060,
+      "test_image_width": 1885,
+      "frame_number": 140,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 6,
+      "original_index": 20,
+      "image": "/root/vggt/my_test_multiview/bicycle_62_4318_10726/06.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/bicycle_62_4318_10726/06.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/bicycle_62_4318_10726/masks/20.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/bicycle_62_4318_10726/images/20.jpg",
+      "camera_match_mse_96": 0.010856974869966507,
+      "extrinsic": [
+        [
+          -0.43978601694107056,
+          0.4782693684101105,
+          -0.7601622939109802,
+          -0.45094192028045654
+        ],
+        [
+          -0.586219847202301,
+          0.4883604645729065,
+          0.6464134454727173,
+          -0.3739880621433258
+        ],
+        [
+          0.6803929209709167,
+          0.7299057841300964,
+          0.06559689342975616,
+          8.726046562194824
+        ]
+      ],
+      "intrinsic": [
+        [
+          1016.8163427863892,
+          0.0,
+          512.2716180411827
+        ],
+        [
+          0.0,
+          1017.1161117553711,
+          288.27169811725616
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 576,
+      "width": 1024,
+      "test_image_height": 1060,
+      "test_image_width": 1885,
+      "frame_number": 175,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    },
+    {
+      "index": 7,
+      "original_index": 23,
+      "image": "/root/vggt/my_test_multiview/bicycle_62_4318_10726/07.jpg",
+      "ground_truth": "/root/vggt/my_test_multiview/bicycle_62_4318_10726/07.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_test/bicycle_62_4318_10726/masks/23.png",
+      "camera_reference_image": "/root/datasets/co3d_legacy/co3d_completion_test/bicycle_62_4318_10726/images/23.jpg",
+      "camera_match_mse_96": 1.822215836000396e-06,
+      "extrinsic": [
+        [
+          0.09979674220085144,
+          0.5376307964324951,
+          -0.8372536897659302,
+          -0.10287132114171982
+        ],
+        [
+          -0.5452359914779663,
+          0.7334222793579102,
+          0.4059672951698303,
+          -0.17190472781658173
+        ],
+        [
+          0.832321047782898,
+          0.4159866273403168,
+          0.36632880568504333,
+          9.498113632202148
+        ]
+      ],
+      "intrinsic": [
+        [
+          1015.0077710543766,
+          0.0,
+          512.2716180411827
+        ],
+        [
+          0.0,
+          1015.3070068359375,
+          288.27169811725616
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 576,
+      "width": 1024,
+      "test_image_height": 1060,
+      "test_image_width": 1885,
+      "frame_number": 202,
+      "pose_source": "closest_monotonic_frame_in_co3d_completion_test"
+    }
+  ]
+}

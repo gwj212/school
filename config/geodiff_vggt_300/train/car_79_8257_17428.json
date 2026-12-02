@@ -1,0 +1,412 @@
+{
+  "scene_id": "car_79_8257_17428",
+  "category": "car",
+  "mode": "geodiff_vggt_1real7target",
+  "dataset_source": "/root/datasets/co3d_legacy/co3d_completion_train/car_79_8257_17428",
+  "input_indices": [
+    0
+  ],
+  "target_indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "views": [
+    {
+      "index": 0,
+      "original_index": 0,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/car_79_8257_17428/images/00.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/car_79_8257_17428/images/00.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/car_79_8257_17428/masks/00.png",
+      "extrinsic": [
+        [
+          0.8542134165763855,
+          -0.24229976534843445,
+          0.46001115441322327,
+          1.5415525436401367
+        ],
+        [
+          0.265432745218277,
+          0.9640145897865295,
+          0.014878547750413418,
+          -0.07344315201044083
+        ],
+        [
+          -0.44706252217292786,
+          0.10939256101846695,
+          0.8877884745597839,
+          1.3695068359375
+        ]
+      ],
+      "intrinsic": [
+        [
+          946.240884065628,
+          0.0,
+          287.91071428131545
+        ],
+        [
+          0.0,
+          946.7031414589185,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 1,
+      "co3d_path": "car/79_8257_17428/images/frame000001.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 1,
+      "original_index": 4,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/car_79_8257_17428/images/04.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/car_79_8257_17428/images/04.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/car_79_8257_17428/masks/04.png",
+      "extrinsic": [
+        [
+          0.9991201758384705,
+          -0.01328357681632042,
+          0.0397791750729084,
+          -0.592824399471283
+        ],
+        [
+          0.011707142926752567,
+          0.9991468787193298,
+          0.03960367664694786,
+          -0.08838161081075668
+        ],
+        [
+          -0.040271319448947906,
+          -0.039103131741285324,
+          0.9984233379364014,
+          1.8341814279556274
+        ]
+      ],
+      "intrinsic": [
+        [
+          938.1876289844513,
+          0.0,
+          287.91071428131545
+        ],
+        [
+          0.0,
+          938.6459522033006,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 26,
+      "co3d_path": "car/79_8257_17428/images/frame000026.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 2,
+      "original_index": 9,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/car_79_8257_17428/images/09.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/car_79_8257_17428/images/09.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/car_79_8257_17428/masks/09.png",
+      "extrinsic": [
+        [
+          0.29809632897377014,
+          -0.24481280148029327,
+          0.9226078987121582,
+          -1.0671672821044922
+        ],
+        [
+          0.519355833530426,
+          0.8525588512420654,
+          0.058420538902282715,
+          -1.1892067193984985
+        ],
+        [
+          -0.8008795976638794,
+          0.46174684166908264,
+          0.38128960132598877,
+          2.665201187133789
+        ]
+      ],
+      "intrinsic": [
+        [
+          913.8983130455017,
+          0.0,
+          287.91071428131545
+        ],
+        [
+          0.0,
+          914.3447704529494,
+          511.5890850766321
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 57,
+      "co3d_path": "car/79_8257_17428/images/frame000057.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 3,
+      "original_index": 13,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/car_79_8257_17428/images/13.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/car_79_8257_17428/images/13.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/car_79_8257_17428/masks/13.png",
+      "extrinsic": [
+        [
+          0.9512278437614441,
+          -0.1199907660484314,
+          -0.2841967046260834,
+          -1.6702628135681152
+        ],
+        [
+          0.10761100798845291,
+          0.9924503564834595,
+          -0.058840543031692505,
+          -0.1542596071958542
+        ],
+        [
+          0.2891114354133606,
+          0.025388069450855255,
+          0.9569587111473083,
+          0.4853091537952423
+        ]
+      ],
+      "intrinsic": [
+        [
+          964.3857270479202,
+          0.0,
+          287.08928571868455
+        ],
+        [
+          0.0,
+          964.8568485560043,
+          511.5890850766321
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 83,
+      "co3d_path": "car/79_8257_17428/images/frame000087.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 4,
+      "original_index": 18,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/car_79_8257_17428/images/18.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/car_79_8257_17428/images/18.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/car_79_8257_17428/masks/18.png",
+      "extrinsic": [
+        [
+          0.9466015100479126,
+          -0.3193172812461853,
+          0.04452071711421013,
+          -3.6556832790374756
+        ],
+        [
+          0.3164294958114624,
+          0.9466187953948975,
+          0.06152433529496193,
+          -0.36839041113853455
+        ],
+        [
+          -0.06178992986679077,
+          -0.04415136203169823,
+          0.9971121549606323,
+          1.3525246381759644
+        ]
+      ],
+      "intrinsic": [
+        [
+          968.0964976549149,
+          0.0,
+          287.91071428131545
+        ],
+        [
+          0.0,
+          968.5694319478581,
+          511.5890850766321
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 114,
+      "co3d_path": "car/79_8257_17428/images/frame000118.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 5,
+      "original_index": 22,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/car_79_8257_17428/images/22.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/car_79_8257_17428/images/22.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/car_79_8257_17428/masks/22.png",
+      "extrinsic": [
+        [
+          -0.8012272119522095,
+          0.24450543522834778,
+          -0.5461245179176331,
+          -1.2606618404388428
+        ],
+        [
+          -0.15719935297966003,
+          0.7946273684501648,
+          0.5863921046257019,
+          -0.4817439913749695
+        ],
+        [
+          0.5773415565490723,
+          0.5556837320327759,
+          -0.5982409715652466,
+          2.9272916316986084
+        ]
+      ],
+      "intrinsic": [
+        [
+          947.6324915885925,
+          0.0,
+          287.08928571868455
+        ],
+        [
+          0.0,
+          948.095428809691,
+          512.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 140,
+      "co3d_path": "car/79_8257_17428/images/frame000145.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 6,
+      "original_index": 27,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/car_79_8257_17428/images/27.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/car_79_8257_17428/images/27.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/car_79_8257_17428/masks/27.png",
+      "extrinsic": [
+        [
+          0.48325008153915405,
+          0.2409372329711914,
+          -0.8416760563850403,
+          1.0335521697998047
+        ],
+        [
+          -0.23276987671852112,
+          0.9621422290802002,
+          0.1417764276266098,
+          -0.6334772706031799
+        ],
+        [
+          0.843971312046051,
+          0.1274033635854721,
+          0.5210382342338562,
+          3.2969534397125244
+        ]
+      ],
+      "intrinsic": [
+        [
+          925.8914858102798,
+          0.0,
+          287.08928571868455
+        ],
+        [
+          0.0,
+          926.3438021199087,
+          511.5890850766321
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 171,
+      "co3d_path": "car/79_8257_17428/images/frame000176.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    },
+    {
+      "index": 7,
+      "original_index": 31,
+      "image": "/root/datasets/co3d_legacy/co3d_completion_train/car_79_8257_17428/images/31.jpg",
+      "ground_truth": "/root/datasets/co3d_legacy/co3d_completion_train/car_79_8257_17428/images/31.jpg",
+      "mask": "/root/datasets/co3d_legacy/co3d_completion_train/car_79_8257_17428/masks/31.png",
+      "extrinsic": [
+        [
+          0.9979113936424255,
+          -0.030928269028663635,
+          -0.05671266093850136,
+          1.3941740989685059
+        ],
+        [
+          0.031945642083883286,
+          0.9993429780006409,
+          0.01712092012166977,
+          -0.15655693411827087
+        ],
+        [
+          0.05614588037133217,
+          -0.018896883353590965,
+          0.9982437491416931,
+          1.9183175563812256
+        ]
+      ],
+      "intrinsic": [
+        [
+          979.1586875915527,
+          0.0,
+          287.5
+        ],
+        [
+          0.0,
+          979.637025983146,
+          511.5890850766321
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "height": 1024,
+      "width": 575,
+      "frame_number": 197,
+      "co3d_path": "car/79_8257_17428/images/frame000202.jpg",
+      "pose_source": "co3d_completion_train/cameras.json"
+    }
+  ]
+}
